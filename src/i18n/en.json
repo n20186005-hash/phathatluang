@@ -841,6 +841,18 @@
     "label": "That Luang Festival",
     "heading": "Boun That Luang",
     "intro": "The That Luang Festival is the grandest national religious and cultural festival in Laos, held annually during the full moon of the 12th lunar month (usually in November).",
-    "content": "The festival lasts from three days to a week. During this time, monks from all over the country and even neighboring countries gather here. At dawn, tens of thousands of devotees participate in a massive alms-giving ceremony (Tak Bat); at night, people hold incense, candles, and flowers for a solemn candlelight procession (Wien Tien) around the main stupa. Beyond religious rituals, the plaza hosts traditional markets, Lao music performances, and folk games. For the Lao people, participating in the That Luang Festival is not just about gaining merit, but an annual reaffirmation of their national identity."
+    "content": "The festival lasts from three days to a week. During this time, monks from all over the country and even neighboring countries gather here. At dawn, tens of thousands of devotees participate in a massive alms-giving ceremony (Tak Bat); at night, people hold incense, candles, and flowers for a solemn candlelight procession (Wien Tien) around the main stupa. Beyond religious rituals, the plaza hosts traditional markets, Lao music performances, and folk games. For the Lao people, participating in the That Luang Festival is not just about gaining merit, but an annual reaffirmation of their national identity.",
+    "tags": [
+      {
+        "icon": "🌕",
+        "title": "November",
+        "desc": "Full Moon"
+      },
+      {
+        "icon": "🕯️",
+        "title": "Wien Tien",
+        "desc": "Candlelight Procession"
+      }
+    ]
   }
 }
