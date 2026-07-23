@@ -17,7 +17,7 @@ const festival = messages.festival;
           <div class="absolute inset-0 bg-gradient-to-t from-teakDeep/80 to-transparent"></div>
           <div class="absolute bottom-6 left-6 right-6 text-ivory">
             <p class="font-hand text-gold text-2xl mb-1">{festival.label}</p>
-            <p class="text-sm opacity-90">Boun That Luang</p>
+            {festival.subtitle && <p class="text-sm opacity-90">{festival.subtitle}</p>}
           </div>
         </div>
         <!-- Decorative element -->

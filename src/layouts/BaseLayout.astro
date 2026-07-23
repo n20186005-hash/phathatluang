@@ -18,7 +18,7 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': ['TouristAttraction', 'LandmarksOrHistoricalBuildings'],
-    name: 'Pha That Luang',
+    name: messages.meta?.schemaName || 'Pha That Luang',
     description,
     image: `${siteConfig.domain}/gallery/${siteConfig.galleryPrefix}1.jpg`,
     url: canonical,
@@ -43,7 +43,7 @@ const jsonLd = [
         dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
         opens: '08:00',
         closes: '17:00',
-        description: '中午可能短暂关闭，请以现场为准',
+        description: messages.meta?.schemaOpeningHoursDesc || 'May close briefly at noon, please check on-site',
       },
     ],
     sameAs: siteConfig.sameAs,

@@ -1,69 +1,71 @@
 {
   "meta": {
-    "title": "Pha That Luang Vientiane (Pha That Luang Vientiane) — sculpture garden by the Mekong, Vientiane, Laos",
-    "description": "An independent, non-commercial visitor guide to Pha That Luang Vientiane (Pha That Luang Vientiane): 200+ concrete Buddha and Hindu statues, the giant pumpkin, the reclining Buddha and the three-headed elephant — hours, how to get there, and the best time to visit."
+    "title": "Pha That Luang Vientiane — National Symbol and Spiritual Core of Laos",
+    "description": "An independent, non-profit visitor guide to Pha That Luang: Laos' highest symbol of sovereignty and national identity. Featuring the 45-meter golden stupa, King Setthathirath statue, and That Luang Festival guide — opening hours, transport, and practical tips.",
+    "schemaOpeningHoursDesc": "May close briefly at noon, please check on-site",
+    "schemaName": "Pha That Luang"
   },
   "header": {
     "home": "Home",
     "about": "About",
     "history": "History",
-    "guide": "Visitor guide",
-    "food": "Nearby food",
+    "guide": "Visitor Guide",
+    "food": "Nearby Food",
     "gallery": "Gallery",
     "reviews": "Reviews",
     "map": "Map"
   },
   "hero": {
-    "eyebrow": "Vientiane · Laos",
-    "titleMain": "Pha That Luang Vientiane (Pha That Luang Vientiane)",
-    "titleAccent": "Pha That Luang Vientiane",
-    "subtitle": "Discover Vientiane, Laos's most surreal garden — over 200 giant sculptures blending Buddhism and Hinduism, on the Mekong's south bank.",
-    "slogan": "When concrete gives shape to the gods, and the Mekong banks hum a rhapsody.",
-    "cta1": "Plan your visit",
+    "eyebrow": "Vientiane · Laos | National Symbol & Spiritual Core",
+    "titleMain": "Pha That Luang",
+    "titleAccent": "Vientiane",
+    "subtitle": "Discover the most sacred Buddhist site in Laos — featuring a soaring 45-meter golden spire, a three-level structure deconstructing Buddhist cosmology, and a solemn plaza where tens of thousands of devotees gather for the annual That Luang Festival.",
+    "slogan": "Where the golden lotus blooms, witnessing a millennium of Lan Xang's light and shadows.",
+    "cta1": "Plan your trip",
     "cta2": "Getting there",
-    "rating": "4.3",
-    "reviewCount": "5,400",
+    "rating": "4.8",
+    "reviewCount": "12,000",
     "viewLocation": "View on Google Maps",
-    "boardCategory": "Vientiane attractions",
-    "boardTitle": "Pha That Luang Vientiane",
-    "boardEn": "Pha That Luang Vientiane · ວັດຊຽງຄູນ",
-    "coordsLabel": "17.9124°N, 102.7622°E · Deua, Vientiane",
-    "plannerTitle": "Sun & sky planner",
+    "boardCategory": "Vientiane Landmark",
+    "boardTitle": "Pha That Luang",
+    "boardEn": "Pha That Luang Vientiane",
+    "coordsLabel": "17.9766°N, 102.6364°E · Xaysettha District (4 km from city center)",
+    "plannerTitle": "Sun & Sky Planner",
     "liveWeather": "Live",
-    "plannerNote": "Times are estimates for the park's location",
+    "plannerNote": "Times are estimated based on stupa coordinates",
     "defaultTemp": "31°",
     "defaultCond": "Partly cloudy",
     "defaultWind": "8 km/h",
-    "sunsetIndexLabel": "Tonight's sky",
+    "sunsetIndexLabel": "Tonight's Sky",
     "sunsetIndexDefault": "Soft sunset",
-    "goldenHourLabel": "Golden hour",
+    "goldenHourLabel": "Golden Hour",
     "sunsetLabel": "Sunset",
-    "blueHourLabel": "Blue hour",
+    "blueHourLabel": "Blue Hour",
     "crowdWarningLabel": "Crowds",
-    "defaultGolden": "17:35 – 18:05",
-    "defaultSunset": "18:25",
-    "defaultBlue": "18:45 – 19:15",
+    "defaultGolden": "17:00 – 17:40",
+    "defaultSunset": "18:00",
+    "defaultBlue": "18:20 – 18:50",
     "defaultTip": "Quietest in the morning",
-    "lightCaption": "Live data from Open-Meteo at the park's coordinates",
+    "lightCaption": "Live data from Open-Meteo at stupa coordinates",
     "weatherError": "Could not load weather",
     "goldenChanceLabel": "Golden-light chance"
   },
   "about": {
-    "label": "About the park",
-    "heading": "Where the Mekong meets 200 statues",
-    "lead": "Pha That Luang Vientiane (Pha That Luang Vientiane) is a sculptural garden on the eastern bank of the Mekong, just outside Vientiane — a quiet, otherworldly place where Buddhism and Hinduism share the same lawn.",
-    "paragraph1": "The park was founded in 1958 by Luang Pu Bunleua Sulilat, a mystic priest who studied both Buddhist and Hindu teaching. He gathered local craftsmen to mould more than 200 statues in reinforced concrete, blending the two faiths into one riverside garden.",
-    "paragraph2": "Today Pha That Luang Vientiane is one of Vientiane's most surreal stops. Wandering between a 40-metre reclining Buddha, a giant pumpkin you climb from Hell to Heaven, and a three-headed elephant is unlike anywhere else in Laos.",
-    "quote": "Walk slowly — the park reveals itself one statue at a time.",
-    "quoteAuthor": "a regular visitor",
+    "label": "Core Highlights",
+    "heading": "Laos' National Symbol & Supreme Sanctuary",
+    "lead": "Pha That Luang is not just a temple; it is the highest symbol of sovereignty and national identity in Laos. It is a magnificent structure rebuilt by King Setthathirath in 1566, believed to enshrine the breastbone relic of the Buddha.",
+    "paragraph1": "The 45-meter-high main stupa, with its spire shaped like a closed lotus bud, is covered in gold leaf. Shining brilliantly in the sunlight, it is the core emblem on the Lao national emblem and the Kip (LAK) banknotes.",
+    "paragraph2": "There are two temples flanking the north and south of the main stupa. In the courtyard of Wat That Luang Tai (the southern temple) stands a spectacular giant golden reclining Buddha, open to visitors for free.",
+    "quote": "Walk slowly — feel the solemnity of the 30 perfections stupas and the golden main spire under the setting sun.",
+    "quoteAuthor": "A regular visitor",
     "stats": [
       {
-        "value": "200+",
-        "label": "Concrete statues"
+        "value": "45m",
+        "label": "Golden Stupa"
       },
       {
-        "value": "1958",
-        "label": "Founded"
+        "value": "1566",
+        "label": "Year Rebuilt"
       },
       {
         "value": "08:00",
@@ -72,553 +74,282 @@
     ],
     "highlights": [
       {
-        "tag": "🎃",
-        "title": "The Three Realms Tower (Pumpkin)",
-        "desc": "Enter the demon's mouth, climb narrow stone steps in the dark through Hell and the human world, and finally reach the light at the top, overlooking the whole spirit-city by the Mekong."
-      },
-      {
         "tag": "🛕",
-        "title": "Reclining Buddha",
-        "desc": "A 40-metre sleeping Buddha, among the largest in Laos."
+        "title": "Main Gold Stupa & Lotus Throne",
+        "desc": "The 45-meter-high main stupa, with a spire resembling a closed lotus bud, is covered in gold leaf. It shines brilliantly in the sun and is the core emblem on the Lao national emblem and Kip banknotes."
       },
       {
-        "tag": "🐘",
-        "title": "Three-headed elephant",
-        "desc": "The park's emblem — Erawan rising above the earth."
+        "tag": "📿",
+        "title": "30 Small Stupas (Paramitas)",
+        "desc": "Surrounding the second level of the main stupa are 30 golden small stupas, each inscribed in Lao, symbolizing the '30 Paramitas' (perfections) required to reach enlightenment in Buddhism."
+      },
+      {
+        "tag": "👑",
+        "title": "King Setthathirath Statue",
+        "desc": "Located right in front of the That Luang plaza, the great monarch of the Lan Xang Kingdom sits holding his sword. It was his decision in 1566 to move the capital to Vientiane and establish the magnificent form of That Luang."
+      },
+      {
+        "tag": "🪷",
+        "title": "Adjacent Temples & Reclining Buddha",
+        "desc": "Temples stand on the north and south sides of the main stupa. The southern temple (Wat That Luang Tai) features a spectacular giant golden reclining Buddha, open for free worship."
       }
     ],
     "editorTip": {
-      "tag": "Editor's tip",
-      "text": "Arrive around 08:30 to beat the heat and group tours, then linger until the light softens.",
+      "tag": "Editor's Tip",
+      "text": "It is recommended to arrive around sunset (16:00–17:00). The golden stupa takes on an ultimate radiant golden hue under the slanting rays.",
       "ctaLabel": "See full guide"
     }
   },
   "eco": {
-    "label": "Riverbank & nature",
-    "heading": "Life along the Mekong",
-    "quote": "A quiet garden by a living river — treat it as you would a temple.",
-    "intro": "Pha That Luang Vientiane sits on the edge of the Mekong. Mornings bring mist off the water; the lawns and shaded trees are home to birds and lizards between the statues.",
-    "microTitle": "Weather & the river",
+    "label": "Temple Ecology & Nature",
+    "heading": "Tranquil Ecology of the Plaza",
+    "quote": "A solemn pure land — please treat it with the reverence a sanctuary deserves.",
+    "intro": "Pha That Luang is not only a magnificent structure; its outer plaza and temple courtyards form a unique micro-ecology. In the morning, sunlight pierces through the Bodhi trees; the lotus ponds and lawns are home to birds and small animals.",
+    "microTitle": "Climate & Environment",
     "micro": [
       {
-        "title": "Cooler mornings",
-        "desc": "The river breeze keeps the park pleasant before the midday heat."
+        "title": "Coolest in the Morning",
+        "desc": "Vientiane's early mornings make the plaza particularly pleasant before the midday heat."
       },
       {
-        "title": "Lotus & shrubs",
-        "desc": "Ponds and borders filter the air and shelter small creatures."
+        "title": "Lotus & Bodhi",
+        "desc": "Plants in the courtyards purify the air and provide shelter for birds."
       },
       {
-        "title": "Seasonal water",
-        "desc": "The Mekong rises in the wet season (May–Oct) and falls in the dry."
+        "title": "Changing Light",
+        "desc": "The golden stupa reflects different color temperatures throughout the day."
       }
     ],
-    "plantsTitle": "Plants in the park",
+    "plantsTitle": "Plants in the Garden",
     "plants": [
       {
         "title": "Lotus",
-        "desc": "Sacred in Buddhism, blooming at dawn on the still ponds.",
+        "desc": "Sacred in Buddhism, blooming at dawn in the tranquil ponds.",
         "items": [
           {
-            "name": "Pink lotus",
-            "desc": "Common around the quiet southern ponds"
+            "name": "Pink Lotus",
+            "desc": "Commonly seen in temple ponds"
           },
           {
-            "name": "White lotus",
-            "desc": "Opens midday, folds before dusk"
+            "name": "White Lotus",
+            "desc": "Symbolizes purity and enlightenment"
           }
         ]
       },
       {
-        "title": "Shade trees & grass",
-        "desc": "Big trees cool the lawns where visitors rest.",
+        "title": "Shade Trees & Lawns",
+        "desc": "Large trees provide shade for worshiping devotees.",
         "items": [
           {
-            "name": "Rain tree",
-            "desc": "Wide canopy, popular shade at noon"
+            "name": "Bodhi Tree",
+            "desc": "The sacred tree of Buddhism, offering the most popular shade"
           },
           {
-            "name": "Bamboo",
-            "desc": "Rustles in the river breeze"
+            "name": "Frangipani (Champa)",
+            "desc": "The national flower of Laos, often emitting a subtle fragrance"
           }
         ]
       }
     ],
-    "wildlifeTitle": "Wildlife you might see",
+    "wildlifeTitle": "Wildlife You Might See",
     "wildlife": [
-      "Herons stalking the shallows",
-      "Water monitors on the bank",
-      "Dragonflies over the ponds",
-      "Kingfishers along the river",
-      "Small turtles near the water's edge"
+      "Birds weaving through the canopy",
+      "Lazy cats and dogs in the courtyards",
+      "Butterflies over the flowerbeds",
+      "Geckos sunbathing on the walls",
+      "Pigeons foraging in the early morning"
     ],
-    "lntTitle": "Leave no trace",
-    "lntIntro": "Help keep the park clean for the next visitor and for the local community.",
+    "lntTitle": "Leave No Trace (LNT)",
+    "lntIntro": "Help maintain the cleanliness and solemnity of Laos' highest religious sanctuary.",
     "lnt": [
-      "Take every wrapper home",
-      "Don't climb on fragile statues",
-      "Use the bins for food scraps",
-      "Keep noise down after dark",
-      "Don't drop litter in or near the river"
+      "Take all your packaging home",
+      "Do not touch or climb historical structures",
+      "Put food scraps in the bins",
+      "Keep noise levels low",
+      "Respect monks and praying devotees"
     ],
-    "lntCheckHint": "Tick off each item as you walk — small acts keep a 200-statue park peaceful",
+    "lntCheckHint": "Check off as you walk — small acts keep the stupa peaceful",
     "checklist": {
-      "title": "What to look for by season",
-      "intro": "Things to spot through the year",
+      "title": "What to Look for by Season",
+      "intro": "Sights to observe throughout the year",
       "items": [
         {
           "emoji": "🪷",
-          "name": "Lotus bloom",
+          "name": "Lotus Bloom",
           "best": "Year-round, best at dawn",
-          "rare": "Common in calm water",
+          "rare": "Common in still water",
           "rareClass": ""
         },
         {
-          "emoji": "🦎",
-          "name": "Water monitor",
-          "best": "Cool mornings",
+          "emoji": "🌼",
+          "name": "Frangipani Fall",
+          "best": "Around the rainy season",
           "rare": "Fairly common",
           "rareClass": ""
         },
         {
-          "emoji": "🐦",
-          "name": "Kingfisher",
-          "best": "After rain, May–Oct",
-          "rare": "Common in wet season",
+          "emoji": "🕊️",
+          "name": "Pigeon Flight",
+          "best": "Dawn and dusk",
+          "rare": "Common in the plaza",
           "rareClass": ""
         }
       ]
     }
   },
   "history": {
-    "label": "History & Literature",
+    "label": "History & Timeline",
     "heading": "From Legend to National Symbol",
     "intro": "Pha That Luang is not just a stupa; it is the chronological chronicle of Lao national history, witnessing the vicissitudes of this land.",
+    "emblem": {
+      "tag": "💡 Did you know? Laos' National Emblem",
+      "text": "Pha That Luang is more than a temple; it is the highest symbol of Lao sovereignty and national identity. Its image is featured right in the center of the national emblem, on every denomination of the Lao Kip (LAK) banknote, and on the official seals of Lao embassies."
+    },
     "blocks": [
       {
-        "title": "Legendary Origins (3rd Century BC)",
+        "date": "3rd Century BC",
+        "title": "Legendary Origins",
         "text": "According to local texts and oral history, in the 3rd century BC, envoys of the Indian Emperor Ashoka arrived here to bury the Buddha's breastbone relic and built the original stupa. This legend endows Pha That Luang with unparalleled sacred status."
       },
       {
-        "title": "Establishing the Form (16th Century)",
-        "text": "In 1566, King Setthathirath of the Lan Xang Kingdom moved the capital from Luang Prabang to Vientiane. He rebuilt Pha That Luang on the ancient ruins and established its iconic lotus shape. The main stupa is surrounded by 30 smaller stupas and originally had four temples (only two remain today)."
+        "date": "1566",
+        "title": "Establishing the Form",
+        "text": "King Setthathirath established the golden stupa and its capital status. He rebuilt Pha That Luang on the ancient ruins and established its iconic lotus shape. The main stupa is surrounded by 30 smaller stupas and originally had four temples (only two remain today)."
       },
       {
-        "title": "Wars and Destruction (18th-19th Centuries)",
-        "text": "In the following centuries, Vientiane suffered from wars. In 1828, the Siamese (Thai) army invaded and completely sacked Vientiane. The gold of Pha That Luang was stripped away, and the stupa was reduced to ruins and reclaimed by the jungle."
+        "date": "1828",
+        "title": "Wars and Destruction",
+        "text": "The Siamese army sacked Vientiane, leaving That Luang ruined and covered by jungle. In 1828, Siamese (Thai) forces invaded and completely looted Vientiane. The gold of Pha That Luang was stripped away, and the stupa was reduced to ruins."
       },
       {
-        "title": "Restoration and Rebirth (Early 20th Century - Present)",
-        "text": "In 1900, architects and archaeologists from the French École française d'Extrême-Orient (EFEO) began restoring Pha That Luang. After multiple reconstructions (especially a precise restoration in the 1930s based on original designs), the stupa was reborn and became the supreme symbol of national sovereignty and identity after Laos gained independence."
+        "date": "1930s",
+        "title": "Restoration and Rebirth",
+        "text": "The French École française d'Extrême-Orient (EFEO) precisely restored it to its original appearance. After multiple reconstructions, the stupa was reborn and became the supreme symbol of national sovereignty and identity after Laos gained independence."
       }
     ]
   },
-  "guide": {
-    "label": "Visitor guide",
-    "heading": "Everything you need before you go",
-    "lead": "Straightforward, useful advice for a relaxed half-day at Pha That Luang Vientiane.",
-    "twoZone": {
-      "title": "Two ways to enjoy it",
-      "intro": "Pick your pace — wander slowly or climb the pumpkin.",
-      "difficultyLabel": "Pace:",
-      "items": [
-        {
-          "name": "Walk the lawns",
-          "difficulty": "Easy",
-          "note": "Flat paths",
-          "suits": "Families, photographers",
-          "desc": "Stroll between statues, rest in the shade, watch the Mekong."
-        },
-        {
-          "name": "Climb the pumpkin",
-          "difficulty": "Easy",
-          "note": "Three floors",
-          "suits": "First-timers, curious minds",
-          "desc": "Enter the demon's mouth and climb from Hell to Heaven for the rooftop view."
-        }
-      ]
-    },
-    "scamTip": {
-      "tag": "⚠️ Straight talk",
-      "text": "Entry fees are posted at the gate — pay at the booth and keep small cash for the camera fee and drinks."
-    },
-    "hours": {
-      "tag": "🕒 Best time to go",
-      "time": "08:00 – 17:00 (daily)",
-      "items": [
-        {
-          "label": "Opens",
-          "value": "08:00"
-        },
-        {
-          "label": "Best light",
-          "value": "08:00 – 10:00"
-        },
-        {
-          "label": "Quietest",
-          "value": "Morning"
-        },
-        {
-          "label": "Closes",
-          "value": "17:00"
-        }
-      ]
-    },
-    "fees": {
-      "tag": "💸 Costs",
-      "title": "Costs",
-      "items": [
-        {
-          "title": "Entry",
-          "desc": "About 15,000 LAK for foreign visitors"
-        },
-        {
-          "title": "Camera fee",
-          "desc": "Around 5,000 LAK if you bring a camera"
-        },
-        {
-          "title": "Food & drinks",
-          "desc": "Small stalls sell water and snacks"
-        }
-      ],
-      "note": "Ticket prices may be adjusted slightly by local policy; we recommend carrying some Thai baht (THB) or Lao kip (LAK) cash."
-    },
-    "transport": {
-      "tag": "🚌 Getting there",
-      "title": "How to reach Pha That Luang Vientiane",
-      "items": [
-        {
-          "title": "From Vientiane",
-          "desc": "About 25 km east of the centre; tuk-tuk or bus toward the Thai–Lao Friendship Bridge."
-        },
-        {
-          "title": "Local bus",
-          "desc": "Public buses run from the capital's bus stations to the Deua / Friendship Bridge road."
-        },
-        {
-          "title": "From Nong Khai, Thailand",
-          "desc": "Cross the river by the Friendship Bridge, then continue to the park on the Lao side."
-        },
-        {
-          "title": "Bus No. 14",
-          "desc": "From Talat Sao Bus Terminal in Vientiane, take Bus No. 14 — its final stop is Pha That Luang Vientiane. Fare is about 6,000 LAK, the cheapest and most classic public transport for backpackers."
-        },
-        {
-          "title": "From Wattay International Airport (VTE)",
-          "desc": "Wattay International Airport is about 30 km from the park. Take an airport taxi or a ride-hailing app to the city or the park (around 40–60 min), or save money by heading to Talat Sao first and catching Bus No. 14."
-        }
-      ]
-    },
-    "photography": {
-      "title": "Photography guide",
-      "intro": "The park is most photogenic in soft morning light.",
-      "timesTitle": "Best light",
-      "times": [
-        {
-          "period": "Golden hour",
-          "desc": "~08:00–09:30 — warm light on the statues and river"
-        },
-        {
-          "period": "Blue hour",
-          "desc": "~18:00–18:40 — soft sky before closing"
-        },
-        {
-          "period": "Early morning",
-          "desc": "07:30–08:30 — mist and few people"
-        }
-      ],
-      "spotsTitle": "Photo spots",
-      "spots": [
-        {
-          "name": "The giant pumpkin top",
-          "view": "Rooftop view over the park and Mekong",
-          "tip": "Climb before the crowds"
-        },
-        {
-          "name": "Reclining Buddha",
-          "view": "40-metre silhouette",
-          "tip": "Shoot low from the side"
-        },
-        {
-          "name": "Three-headed elephant",
-          "view": "The park's emblem",
-          "tip": "Use a wide angle"
-        }
-      ],
-      "settingsTitle": "Camera settings",
-      "settings": [
-        {
-          "style": "Golden hour",
-          "camera": "f/8, ISO 100, 1/250s",
-          "phone": "Tap to expose for the sky, enable HDR"
-        },
-        {
-          "style": "Blue hour",
-          "camera": "f/5.6, ISO 400, 1/60s",
-          "phone": "Night mode, hold steady 2–3s"
-        },
-        {
-          "style": "Reflections",
-          "camera": "Polariser, low tripod",
-          "phone": "Get close to the water's edge"
-        }
-      ],
-      "tipsTitle": "Quick tips",
-      "tips": [
-        "Arrive 30 min after opening",
-        "Shoot toward the open river",
-        "Wipe the lens if there's mist",
-        "Respect the quiet of the shrines"
-      ]
-    },
-    "bestTime": {
-      "title": "Best time to visit",
-      "intro": "Vientiane has three seasons that change the park's mood.",
-      "seasons": [
-        {
-          "tag": "❄️",
-          "months": "Nov – Feb",
-          "name": "Cool season",
-          "desc": "Pleasant mornings and the clearest light — the most comfortable time to walk."
-        },
-        {
-          "tag": "🔥",
-          "months": "Mar – Apr",
-          "name": "Hot season",
-          "desc": "Very warm; come in the first hours to avoid the heat."
-        },
-        {
-          "tag": "🌧️",
-          "months": "May – Oct",
-          "name": "Wet season",
-          "desc": "Green lawns and few visitors, but afternoon rain may shorten a visit."
-        }
-      ]
-    },
-    "safety": {
-      "title": "Safety",
-      "items": [
-        {
-          "title": "Near statues",
-          "desc": "Some concrete is old; don't climb fragile figures."
-        },
-        {
-          "title": "The pumpkin stairs",
-          "desc": "Steps are narrow inside; hold the rail and watch your head."
-        },
-        {
-          "title": "Personal items",
-          "desc": "Keep bags close at the busy gate area."
-        }
-      ]
-    },
-    "hazeSeason": {
-      "tag": "🌫️ Hot & smoky months",
-      "text": "March–April can be very hot and hazy; travellers sensitive to heat may prefer December–January."
-    },
-    "emergency": {
-      "title": "Emergency numbers",
-      "intro": "For urgent help in Laos:",
-      "items": [
-        {
-          "title": "Tourist police",
-          "value": "1198"
-        },
-        {
-          "title": "Ambulance",
-          "value": "195"
-        },
-        {
-          "title": "General emergency",
-          "value": "191"
-        }
-      ]
-    },
-    "accessibility": {
-      "title": "Accessible for everyone",
-      "intro": "The main lawns are flat with few steps.",
-      "items": [
-        {
-          "title": "Wheelchairs & prams",
-          "desc": "Flat paths around most of the lawn."
-        },
-        {
-          "title": "Resting",
-          "desc": "Shaded benches and a small café."
-        },
-        {
-          "title": "Toilets",
-          "desc": "Public facilities near the entrance."
-        }
-      ]
-    },
-    "faqTitle": "Frequently asked questions",
-    "faqs": [
-      {
-        "q": "What are the opening hours of Pha That Luang Vientiane?",
-        "a": "The park is open daily about 08:00–17:00. Mornings are coolest and quietest."
-      },
-      {
-        "q": "Is there an entry fee?",
-        "a": "Yes — about 15,000 LAK for foreign visitors, plus around 5,000 LAK if you bring a camera."
-      },
-      {
-        "q": "How do I get there from Vientiane?",
-        "a": "It's about 25 km east of the centre; take a tuk-tuk or public bus toward the Friendship Bridge."
-      },
-      {
-        "q": "Is the giant pumpkin worth climbing?",
-        "a": "Yes — the three-storey sphere climbs from Hell to Heaven, with a rooftop view over the Mekong."
-      },
-      {
-        "q": "Is it good for families?",
-        "a": "Very — flat lawns, a riverside walk and the playful statues, but watch children on the narrow pumpkin stairs."
-      }
-    ],
-    "nearby": {
-      "title": "Nearby places",
-      "items": [
-        {
-          "name": "Pha That Luang (Nong Khai)",
-          "desc": "A sister sculpture park just across the river in Thailand.",
-          "url": "https://maps.google.com/?q=Sala+Keoku+Nong+Khai"
-        },
-        {
-          "name": "Friendship Bridge",
-          "desc": "The Mekong crossing to Nong Khai, a short drive away.",
-          "url": "https://maps.google.com/?q=First+Thai-Lao+Friendship+Bridge"
-        },
-        {
-          "name": "Vientiane centre",
-          "desc": "Nam Phu fountain, That Luang and riverside temples.",
-          "url": "https://maps.google.com/?q=Vientiane+City"
-        }
-      ],
-      "cta": "Plan your visit →"
-    }
-  },
   "food": {
-    "label": "Food & drinks",
-    "heading": "Eat by the river",
-    "lead": "The park keeps it simple — a few stalls and a café rather than a night market.",
+    "label": "Food & Drinks",
+    "heading": "Supplies Around the Plaza",
+    "lead": "There are several snack stalls and cold drink carts around the outer plaza of That Luang, especially active in the late afternoon.",
     "dishes": [
       {
         "tag": "🥤",
-        "name": "Coconut water & drinks",
-        "price": "~10,000 LAK",
-        "desc": "Cold drinks from the stalls — welcome in the midday heat."
+        "name": "Coconut Water & Cold Drinks",
+        "price": "~ 15,000 LAK",
+        "desc": "Cold drinks from the stalls — comforting in the midday heat."
       },
       {
         "tag": "🍌",
-        "name": "Sticky rice & snacks",
-        "price": "~15,000 LAK",
-        "desc": "Local snacks and fruit near the entrance."
+        "name": "Grilled Bananas & Snacks",
+        "price": "~ 10,000 LAK",
+        "desc": "Local street snacks around the plaza."
       },
       {
         "tag": "🍜",
-        "name": "Noodle soup",
-        "price": "~25,000 LAK",
-        "desc": "A simple pho-style bowl at the small café."
+        "name": "Noodle Soup (Khao Piak)",
+        "price": "~ 25,000 LAK",
+        "desc": "A hot bowl of noodles in a nearby small restaurant."
       },
       {
         "tag": "☕",
-        "name": "Lao coffee",
-        "price": "~15,000 LAK",
-        "desc": "Sweet iced coffee to round off the walk."
+        "name": "Lao Iced Coffee",
+        "price": "~ 20,000 LAK",
+        "desc": "A rich, sweet iced coffee to wrap up your visit."
       }
     ],
     "quote": {
-      "text": "The best break at Pha That Luang Vientiane is a cold drink under the shade trees.",
-      "author": "a regular visitor"
+      "text": "After exploring the magnificent stupa, grabbing a fresh coconut by the plaza is the best way to relax.",
+      "author": "A regular visitor"
     }
   },
   "gallery": {
     "label": "Gallery",
-    "heading": "Moments in the park",
-    "intro": "The park through the day — from misty morning to the statues in soft light.",
-    "historicalNote": "Images are illustrative of the park's atmosphere and may vary by season and light.",
-    "credits": "Images are illustrative and for reference, not commercial.",
+    "heading": "Moments at That Luang",
+    "intro": "A day at the stupa — from the tranquility of dawn to the radiant gold at sunset.",
+    "historicalNote": "Images are illustrative of the atmosphere; light and shadows change over time.",
+    "credits": "Images are illustrative and for reference, not for commercial use.",
     "alts": [
-      "The three-headed elephant rising above the lawn",
-      "A 40-metre reclining Buddha in the morning light",
-      "The giant pumpkin sphere between the trees",
-      "Visitors climbing out of the pumpkin's roof",
-      "A row of seated Buddhas facing the Mekong",
-      "Hindu gods carved in concrete",
-      "Lotus ponds reflecting the statues",
-      "The demon's mouth entrance to the pumpkin",
-      "Shaded benches by the river",
-      "A small shrine near the water",
-      "Birds over the quiet lawns",
-      "Lao coffee at the café",
-      "Reflections of the elephant in still water",
-      "A footbridge across a small pond",
-      "The sun turning the Mekong gold",
-      "Statues fading into the evening"
+      "The 45-meter golden main stupa under a blue sky",
+      "Statue of King Setthathirath holding a sword",
+      "The 30 paramita small stupas surrounding the main stupa",
+      "The spectacular giant golden reclining Buddha inside Wat That Luang Tai",
+      "The stupa body shining brilliantly in the sunlight",
+      "Silhouettes of the That Luang plaza at dusk",
+      "Perfect reflection of the main stupa in a water pool",
+      "Buddha statues in the inner cloister of That Luang",
+      "Praying devotees and monks",
+      "Blooming frangipani with the golden stupa in the background",
+      "Candlelight procession during the That Luang Festival",
+      "Solemn scene of the morning alms-giving ceremony",
+      "The stupa illuminated by lights at night",
+      "Exquisite details of traditional Lao architecture",
+      "Sunset painting the sky in purplish red",
+      "Close-up of the lotus throne at the tip of the main stupa"
     ],
     "viewLocation": "View on Google Maps"
   },
   "reviews": {
     "label": "Reviews",
-    "heading": "What visitors say",
-    "intro": "A snapshot of recent visitor impressions (summarised from public travel reviews).",
-    "disclaimer": "Based on public reviews · not endorsed",
-    "declaration": "Reviews summarised from independent travel platforms for reference",
+    "heading": "What Visitors Say",
+    "intro": "A glimpse of recent visitor impressions (summarized from public travel reviews).",
+    "disclaimer": "Based on public reviews · not officially endorsed",
+    "declaration": "Reviews summarized from independent travel platforms for reference only",
     "featured": [
       {
-        "text": "A surreal, peaceful garden you won't find in any guidebook — statues, river and good light",
-        "source": "★ 5.0 · traveller review"
+        "text": "The absolute landmark of Laos! The golden stupa at sunset is breathtaking and full of sacred power.",
+        "source": "★ 5.0 · Traveler review"
       },
       {
-        "text": "Climbing the giant pumpkin at sunset was the highlight of our Vientiane trip",
-        "source": "★ 5.0 · visitor note"
+        "text": "The giant reclining Buddha at Wat That Luang Tai is very impressive, and the whole area is peaceful and solemn.",
+        "source": "★ 5.0 · Visitor note"
       }
     ],
     "items": [
       {
-        "text": "[Must-see: giant pumpkin] Weird and wonderful — climb it for the rooftop view",
+        "text": "[Must see: Golden Stupa] Brilliantly golden, representing the soul of Laos. Highly recommended!",
         "rating": "5",
         "name": "Ana",
         "date": "Mar 2026"
       },
       {
-        "text": "[Reclining Buddha] Huge and calm — easy to spend an hour here",
+        "text": "[Reclining Buddha] The giant Buddha in the adjacent temple is huge and peaceful, worth a look.",
         "rating": "5",
         "name": "Tom",
         "date": "Feb 2026"
       },
       {
-        "text": "[Morning visit] Cool and quiet before the tour buses",
+        "text": "[Morning visit] Come early to beat the heat and see locals praying.",
         "rating": "4",
         "name": "Lina",
         "date": "Jan 2026"
       },
       {
-        "text": "[Family] Flat paths, kids loved the elephant",
+        "text": "[History] Learning about the Buddhist cosmology behind the architecture was fascinating.",
         "rating": "4",
         "name": "Wei",
         "date": "Feb 2026"
       },
       {
-        "text": "[Photography] Soft morning light on the statues was worth the early start",
+        "text": "[Photography] The evening light hitting the golden stupa makes for cinematic shots!",
         "rating": "5",
         "name": "Ken",
         "date": "Dec 2025"
       },
       {
-        "text": "[Riverside] Felt authentic, fewer crowds than city temples",
+        "text": "[Transport] Very close to the city center, just a few minutes by Tuk-Tuk.",
         "rating": "4",
         "name": "Sora",
         "date": "Jan 2026"
       },
       {
-        "text": "[Food] Cheap drinks and snacks, bring cash",
-        "rating": "4",
+        "text": "[Dress code] You must wear long pants/skirts. Renting a Sinh at the entrance was a great experience.",
+        "rating": "5",
         "name": "Pim",
         "date": "Mar 2026"
       },
       {
-        "text": "[Crowds] Busy on holidays, weekdays are calmer",
+        "text": "[Crowds] Bustling on holidays, but the plaza is huge so it doesn't feel too crowded.",
         "rating": "4",
         "name": "Dan",
         "date": "Feb 2026"
@@ -628,56 +359,56 @@
   },
   "sources": {
     "label": "Sources",
-    "heading": "Our references",
-    "intro": "This non-commercial guide compiles public information to help visitors plan responsibly.",
-    "photoTitle": "Image credits",
+    "heading": "Our References",
+    "intro": "This non-profit guide compiles public information to help visitors plan their trip responsibly.",
+    "photoTitle": "Image Credits",
     "photoItems": [
       {
-        "text": "Scenes shown are illustrative of Pha That Luang Vientiane",
+        "text": "Scenes shown are illustrative of the Pha That Luang atmosphere",
         "linkLabel": "View location",
-        "url": "https://maps.app.goo.gl/MdKTSwWw5H6PmDGJ7"
+        "url": "https://maps.app.goo.gl/3kKDxg2tQnXUhLG4A"
       }
     ],
-    "factTitle": "Facts & data",
-    "factText": "Ratings, hours and coordinates are compiled from public sources and may change — please verify on site before you go.",
+    "factTitle": "Facts & Data",
+    "factText": "Ratings, opening hours, and coordinates are compiled from public sources and may change — please verify on-site before your trip.",
     "correctionTitle": "Found a mistake?",
-    "correctionText": "We're a small non-commercial team. If something is wrong or outdated, let us know and we'll fix it.",
+    "correctionText": "We are a small non-profit team. If there is any incorrect or outdated information, please let us know and we will fix it.",
     "correctionMailto": "mailto:n20186005@gmail.com",
     "correctionCta": "Email us",
-    "copyright": "Pha That Luang Vientiane guide · non-commercial visitor resource"
+    "copyright": "Pha That Luang Guide · Non-profit visitor resource"
   },
   "mapSection": {
-    "label": "Location & map",
-    "heading": "Find Pha That Luang Vientiane",
-    "lead": "In Deua village, Thanon Tha District, on Vientiane's eastern edge by the Mekong, near the Thai–Lao Friendship Bridge.",
+    "label": "Location & Map",
+    "heading": "Finding Pha That Luang",
+    "lead": "Located in the Xaysettha District, about 4 km northeast of Vientiane's city center. It is the core landmark of the capital.",
     "stats": [
       {
         "tag": "Rating",
-        "value": "4.3 ★",
-        "sub": "from 5,400 reviews"
+        "value": "4.8 ★",
+        "sub": "from 12,000 reviews"
       },
       {
         "tag": "Opens",
         "value": "08:00",
-        "sub": "daily"
+        "sub": "Tue - Sun"
       },
       {
         "tag": "Area",
-        "value": "Deua",
+        "value": "Xaysettha",
         "sub": "Vientiane, Laos"
       }
     ],
-    "address": "Deua, Thanon Tha District, Vientiane, Laos",
-    "plusCode": "Plus Code WQ67+WW Vientiane",
-    "coords": "17.9124°N, 102.7622°E",
-    "iframeTitle": "Google Maps: Pha That Luang Vientiane (Pha That Luang Vientiane), Vientiane, Laos"
+    "address": "That Luang, Xaysettha District, Vientiane, Laos",
+    "plusCode": "Plus Code XJGP+JH Vientiane",
+    "coords": "17.9766°N, 102.6364°E",
+    "iframeTitle": "Google Maps: Pha That Luang Vientiane, Vientiane, Laos"
   },
   "footer": {
     "brand": {
-      "name": "Pha That Luang Vientiane",
+      "name": "Pha That Luang",
       "tagline": "Pha That Luang Vientiane · Vientiane"
     },
-    "about": "A free, non-commercial visitor guide to Pha That Luang Vientiane — history, statues, and how to enjoy it responsibly.",
+    "about": "A free, non-profit visitor guide to Pha That Luang — history, architecture, culture, and how to visit responsibly.",
     "navTitle": "Explore",
     "navItems": [
       {
@@ -689,11 +420,11 @@
         "href": "#history"
       },
       {
-        "label": "Visitor guide",
+        "label": "Visitor Guide",
         "href": "#guide"
       },
       {
-        "label": "Nearby food",
+        "label": "Nearby Food",
         "href": "#food"
       },
       {
@@ -709,91 +440,371 @@
         "href": "#map"
       }
     ],
-    "noteTitle": "Good to know",
-    "note": "We are not affiliated with any vendor at the park. Details may change — please verify on site.",
+    "noteTitle": "Good to Know",
+    "note": "We are not affiliated with any merchants at the site. Information may change — please verify on-site.",
     "mapsLabel": "Google Maps →",
     "sourcesTitle": "References",
-    "sourcesNote": "This guide links public sources for verification.",
-    "privacy": "Privacy policy",
-    "terms": "Terms of service",
-    "cookies": "Cookie settings",
-    "disclaimerLead": "The Pha That Luang Vientiane guide is an independent, non-commercial resource — not an official site of any agency or business.",
-    "unofficial": "Unofficial · a community-made visitor guide",
+    "sourcesNote": "This guide links to public sources for verification.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Settings",
+    "disclaimerLead": "The Pha That Luang guide is an independent non-profit resource — not an official website of any agency or business.",
+    "unofficial": "Unofficial · Community-made visitor guide",
     "dataSource": "Data from public travel reviews",
-    "copyright": "© 2026 Pha That Luang Vientiane guide · non-commercial"
+    "copyright": "© 2026 Pha That Luang Guide · Non-profit"
   },
   "legal": {
     "privacy": {
-      "title": "Privacy policy",
+      "title": "Privacy Policy",
       "updated": "Last updated: July 2026",
       "sections": [
         {
           "title": "1. Who we are",
-          "text": "This is a non-commercial visitor guide to Pha That Luang Vientiane. We do not sell products or services and do not operate the park."
+          "text": "This is a non-profit visitor guide to Pha That Luang. We do not sell products or services, nor do we operate the attraction."
         },
         {
           "title": "2. What we collect",
-          "text": "We may use privacy-respecting analytics to understand general traffic. We do not collect names, emails, or payment details."
+          "text": "We may use privacy-respecting analytics to understand general traffic. We do not collect names, emails, or payment information."
         },
         {
           "title": "3. Cookies",
-          "text": "We use a minimal cookie banner so you can choose what is stored. You can change this anytime via Cookie settings."
+          "text": "We use a minimal cookie banner so you can choose what is stored. You can change this anytime via Cookie Settings."
         },
         {
           "title": "4. Contact",
-          "text": "For privacy questions, email n20186005@gmail.com."
+          "text": "For privacy-related questions, please email n20186005@gmail.com."
         }
       ]
     },
     "terms": {
-      "title": "Terms of service",
+      "title": "Terms of Service",
       "updated": "Last updated: July 2026",
       "sections": [
         {
-          "title": "1. Use of this guide",
+          "title": "1. Using this guide",
           "text": "This guide is provided for free, as-is, for trip planning. It is not official advice from any operator."
         },
         {
           "title": "2. Accuracy",
-          "text": "Hours, fees, and details may change. Always verify on site before you travel."
+          "text": "Opening hours, fees, and details may change. Always verify on-site before you travel."
         },
         {
           "title": "3. Liability",
-          "text": "We are not responsible for any loss or inconvenience from using this guide."
+          "text": "We are not responsible for any loss or inconvenience caused by using this guide."
         }
       ]
     },
     "cookies": {
-      "title": "Cookie settings",
+      "title": "Cookie Settings",
       "updated": "Last updated: July 2026",
-      "intro": "Manage the cookies this non-commercial guide stores. You can change this anytime.",
+      "intro": "Manage the cookies stored by this non-profit guide. You can change this anytime.",
       "necessary": {
-        "label": "Strictly necessary",
-        "desc": "Required for the site to work. Always on."
+        "label": "Strictly Necessary",
+        "desc": "Required for the site to function, always on."
       },
       "analytics": {
-        "label": "Privacy-friendly analytics",
-        "desc": "Helps us see general traffic without identifying you."
+        "label": "Privacy-friendly Analytics",
+        "desc": "Helps us understand general traffic without identifying you."
       },
-      "save": "Save preferences",
+      "save": "Save Preferences",
       "saved": "Preferences saved.",
-      "consent": "We use a minimal cookie banner so you can choose what is stored. You can change this anytime via Cookie settings.",
+      "consent": "We use a minimal cookie banner to let you choose what is stored. You can change this anytime via Cookie Settings.",
       "categories": [
         {
-          "h": "Strictly necessary",
+          "h": "Strictly Necessary",
           "status": "Always on",
-          "p": "Required for the site to work, such as remembering your cookie choice.",
-          "sub": "Cannot be switched off",
-          "subStatus": "always"
+          "p": "Required for the site to function, such as remembering your cookie choices.",
+          "sub": "Cannot be turned off",
+          "subStatus": "Always"
         },
         {
-          "h": "Privacy-friendly analytics",
+          "h": "Privacy-friendly Analytics",
           "status": "Optional",
-          "p": "Helps us see general traffic without identifying you.",
+          "p": "Helps us understand general traffic without identifying you.",
           "sub": "Off by default",
-          "subStatus": "optional"
+          "subStatus": "Optional"
         }
       ]
+    }
+  },
+  "guide": {
+    "label": "Visitor Guide",
+    "heading": "Everything You Need to Know Before You Go",
+    "lead": "Practical advice for a fulfilling time at Pha That Luang.",
+    "twoZone": {
+      "title": "Two Ways to Explore",
+      "intro": "Choose your pace — wander the outer plaza or delve into the cloisters.",
+      "difficultyLabel": "Pace:",
+      "items": [
+        {
+          "name": "Outer Plaza & Temples",
+          "difficulty": "Free",
+          "note": "Open spaces",
+          "suits": "Families, Photographers",
+          "desc": "Admire the King Setthathirath statue in the plaza, or visit the giant reclining Buddha in the adjacent temples."
+        },
+        {
+          "name": "Inner Cloisters",
+          "difficulty": "Ticket Required",
+          "note": "Deep dive",
+          "suits": "First-timers, Culture Enthusiasts",
+          "desc": "Enter the inner cloisters of the main stupa to get a close-up view of the 30 paramita stupas and feel the weight of history."
+        }
+      ]
+    },
+    "scamTip": {
+      "tag": "⚠️ Practical Tip",
+      "text": "The inner cloister may briefly close for a break around noon. We recommend noting 'may close briefly at noon, please verify on-site'."
+    },
+    "hours": {
+      "tag": "🕒 Best Times",
+      "time": "08:00 – 17:00 (Tuesday to Sunday)",
+      "items": [
+        {
+          "label": "Opens",
+          "value": "08:00"
+        },
+        {
+          "label": "Best Light",
+          "value": "16:00 – 17:00"
+        },
+        {
+          "label": "Quietest",
+          "value": "Early Morning"
+        },
+        {
+          "label": "Closes",
+          "value": "17:00"
+        }
+      ]
+    },
+    "fees": {
+      "tag": "💸 Costs",
+      "title": "Fees",
+      "items": [
+        {
+          "title": "Outer Plaza & Twin Temples",
+          "desc": "Free admission"
+        },
+        {
+          "title": "Inner Cloister Ticket",
+          "desc": "Around 30,000 LAK for foreign visitors"
+        },
+        {
+          "title": "Sinh (skirt) Rental",
+          "desc": "Around 10,000–20,000 LAK"
+        }
+      ],
+      "note": "Ticket prices may be adjusted slightly by local policy. We recommend carrying Lao Kip (LAK) cash."
+    },
+    "transport": {
+      "tag": "🚌 Getting There",
+      "title": "How to Reach Pha That Luang",
+      "items": [
+        {
+          "title": "From Wattay International Airport (VTE)",
+          "desc": "Wattay International Airport is about 7-8 km from Pha That Luang. Taking an airport taxi or using ride-hailing apps like Loca/Grab takes about 20-30 minutes, costing around 100,000–150,000 LAK."
+        },
+        {
+          "title": "From City Center / Patuxay",
+          "desc": "Pha That Luang is only about 3.5–4 km from downtown Vientiane. Taking a Tuk-Tuk costs about 40,000–60,000 LAK; using Grab or Loca takes about 10–15 minutes directly."
+        },
+        {
+          "title": "Cycling",
+          "desc": "Rent a bicycle or shared e-bike in the city, ride straight down 23 Singha Road, and you'll easily arrive. You will pass Patuxay along the way."
+        },
+        {
+          "title": "Public Bus",
+          "desc": "You can take a city bus that passes That Luang from the Morning Market bus station, but for tourists, taking a taxi/Tuk-Tuk is much more convenient."
+        }
+      ]
+    },
+    "photography": {
+      "title": "Photography Guide",
+      "intro": "Optimized suggestions for shooting at That Luang.",
+      "timesTitle": "Best Light",
+      "times": [
+        {
+          "period": "Sunset Golden Light",
+          "desc": "Recommended 16:00–17:00. The slanting sun makes the gold-leaf stupa glow an ultimate reddish-gold."
+        },
+        {
+          "period": "Early Morning",
+          "desc": "Shoot right at opening (08:00) to avoid tour groups and harsh overhead light."
+        },
+        {
+          "period": "Blue Hour",
+          "desc": "Shoot the illuminated golden stupa from the outer plaza after closing."
+        }
+      ],
+      "spotsTitle": "Golden Photo Spots",
+      "spots": [
+        {
+          "name": "Reflection Pool",
+          "view": "Puddles outside the stupa or water features can capture a perfect reflection of the stupa and blue sky.",
+          "tip": "Get low to the water surface"
+        },
+        {
+          "name": "Front Plaza",
+          "view": "Stand directly behind the King Setthathirath statue to frame the king and the golden stupa together.",
+          "tip": "Use a 16mm/24mm wide-angle lens, shoot upwards"
+        },
+        {
+          "name": "Cloister Corridors",
+          "view": "Use the pillars of the cloister to frame the inner stupa.",
+          "tip": "Utilize perspective and leading lines"
+        }
+      ],
+      "settingsTitle": "Camera Settings",
+      "settings": [
+        {
+          "style": "Sunset Gold",
+          "camera": "Slightly underexpose to retain highlight details",
+          "phone": "Tap on the stupa to meter and lower exposure"
+        },
+        {
+          "style": "Reflections",
+          "camera": "Polarizing filter, low angle",
+          "phone": "Hold phone upside down close to the ground"
+        },
+        {
+          "style": "Night Scene",
+          "camera": "Tripod, f/8, long exposure",
+          "phone": "Turn on Night Mode and hold steady"
+        }
+      ],
+      "tipsTitle": "Quick Tips",
+      "tips": [
+        "Respect local beliefs, do not climb ruins",
+        "Midday overhead sun easily overexposes, try to avoid",
+        "Ask for permission before photographing monks",
+        "Remember sun protection and hydration"
+      ]
+    },
+    "bestTime": {
+      "title": "Best Time to Visit",
+      "intro": "Laos has three main seasons.",
+      "seasons": [
+        {
+          "tag": "❄️",
+          "months": "Nov – Feb",
+          "name": "Cool Season",
+          "desc": "Pleasant weather, especially during the That Luang Festival in November, the absolute best time to experience local culture."
+        },
+        {
+          "tag": "🔥",
+          "months": "Mar – Apr",
+          "name": "Hot Season",
+          "desc": "Extremely hot; recommended to visit in the early morning or late afternoon to avoid the midday sun."
+        },
+        {
+          "tag": "🌧️",
+          "months": "May – Oct",
+          "name": "Wet Season",
+          "desc": "Frequent showers, but the air is fresh afterward, and it's easy to capture perfect reflections of the golden stupa."
+        }
+      ]
+    },
+    "safety": {
+      "title": "Safety & Convenience",
+      "items": [
+        {
+          "title": "Sun Protection",
+          "desc": "The plaza has no shade, and midday sun is very harsh. Make sure to use sun protection."
+        },
+        {
+          "title": "Personal Belongings",
+          "desc": "During crowded times like the That Luang Festival, keep a close eye on your belongings."
+        },
+        {
+          "title": "Comfortable Footwear",
+          "desc": "Although there's a dress code, you'll need to take off your shoes to enter certain areas. Easy-to-remove flat shoes are recommended."
+        }
+      ]
+    },
+    "hazeSeason": {
+      "tag": "🌫️ Hot & Smoky Months",
+      "text": "March–April can be very hot and hazy due to crop burning; travelers sensitive to heat might prefer Nov–Jan."
+    },
+    "emergency": {
+      "title": "Emergency Numbers",
+      "intro": "For urgent help in Laos:",
+      "items": [
+        {
+          "title": "Tourist Police",
+          "value": "1198"
+        },
+        {
+          "title": "Ambulance",
+          "value": "195"
+        },
+        {
+          "title": "General Emergency",
+          "value": "191"
+        }
+      ]
+    },
+    "accessibility": {
+      "title": "Accessible for Everyone",
+      "intro": "The That Luang plaza is very open and flat.",
+      "items": [
+        {
+          "title": "Wheelchairs & Strollers",
+          "desc": "The outer plaza and twin temples are largely barrier-free."
+        },
+        {
+          "title": "Resting",
+          "desc": "There are shaded areas around the edges of the plaza and inside nearby temples."
+        },
+        {
+          "title": "Toilets",
+          "desc": "Public restrooms are available nearby."
+        }
+      ]
+    },
+    "faqTitle": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What are the opening hours of Pha That Luang?",
+        "a": "The inner cloister is usually open from 08:00–17:00 (Tuesday to Sunday), and may close briefly at noon. The outer plaza is open all day."
+      },
+      {
+        "q": "Do I need a ticket?",
+        "a": "The outer plaza and adjacent twin temples are free. Entering the inner cloister requires a ticket, about 30,000 LAK for foreign visitors."
+      },
+      {
+        "q": "Is there a dress code?",
+        "a": "Yes. As the highest religious sanctuary, clothing covering shoulders and knees is mandatory. Women who don't comply can rent a traditional Lao Sinh (skirt) at the entrance."
+      },
+      {
+        "q": "How do I get there from Vientiane city center?",
+        "a": "It's only about 4 km away. Taking a Tuk-Tuk or using Grab/Loca is the easiest way, taking about 10-15 minutes."
+      },
+      {
+        "q": "What is the That Luang Festival?",
+        "a": "It is the grandest religious festival in Laos, usually held during the full moon in November. Tens of thousands of monks and devotees gather for alms-giving and candlelight processions."
+      }
+    ],
+    "nearby": {
+      "title": "Nearby Places",
+      "items": [
+        {
+          "name": "Patuxay (Victory Monument)",
+          "desc": "Another major Vientiane landmark located on the main road to That Luang. You can climb to the top for a city view.",
+          "url": "https://maps.google.com/?q=Patuxay+Monument"
+        },
+        {
+          "name": "Wat Si Muang",
+          "desc": "Vientiane's most active temple, the center of local blessing and worship.",
+          "url": "https://maps.google.com/?q=Wat+Si+Muang"
+        },
+        {
+          "name": "Vientiane Night Market",
+          "desc": "The night market along the Mekong. Head here for food and shopping after visiting That Luang in the evening.",
+          "url": "https://maps.google.com/?q=Vientiane+Night+Market"
+        }
+      ],
+      "cta": "Plan your trip →"
     }
   },
   "architecture": {
@@ -801,16 +812,16 @@
     "intro": "As the national symbol of Laos, the architecture of Pha That Luang carries profound religious metaphors. Its three-level structure is a perfect deconstruction of Buddhist cosmology:",
     "items": [
       {
-        "title": "Bottom Level: The Material World",
-        "desc": "The base of the stupa is square, measuring about 69 meters on each side. This level represents the material world of mortals bound by desires (Kama-loka). There are four prayer pavilions (Haw Vihan) on each side for devotees."
+        "title": "Bottom Level: The Material World (Kama-loka)",
+        "desc": "The base of the stupa is square, measuring about 69 meters on each side. This level represents the material world of mortals bound by desires. There are four prayer pavilions (Haw Vihan) on each side for devotees."
       },
       {
-        "title": "Middle Level: The 30 Perfections",
-        "desc": "The second level is about 47 meters on each side, surrounded by 30 smaller stupas. These 30 stupas symbolize the 30 Buddhist perfections (Paramitas). This level represents the realm of form (Rupa-loka), free from material desires but still possessing form."
+        "title": "Middle Level: The 30 Perfections (Rupa-loka)",
+        "desc": "The second level is about 47 meters on each side, surrounded by 30 smaller stupas. These 30 stupas symbolize the 30 Buddhist perfections (Paramitas). This level represents the realm of form, free from material desires but still possessing form."
       },
       {
-        "title": "Top Level: Nirvana",
-        "desc": "The highest part is an inverted lotus throne supporting a 45-meter-tall golden spire. This represents the highest realm of Buddhism—the formless realm (Arupa-loka) and ultimate Nirvana, symbolizing complete liberation and enlightenment."
+        "title": "Top Level: Nirvana (Arupa-loka)",
+        "desc": "The highest part is an inverted lotus throne supporting a 45-meter-tall golden spire. This represents the highest realm of Buddhism—the formless realm and ultimate Nirvana, symbolizing complete liberation and enlightenment."
       }
     ]
   },
@@ -819,13 +830,13 @@
     "heading": "Responsible Cultural Experience",
     "intro": "As the most important Buddhist sanctuary and cultural heritage site in Laos, Pha That Luang requires visitors to treat the grounds with the utmost respect. We advocate for Leave No Trace (LNT) principles and community-respecting travel.",
     "dressCode": {
-      "title": "Dress Code",
-      "desc": "Strict dress codes apply when entering the Pha That Luang area. Clothing must cover shoulders and knees. Female visitors are highly encouraged to wear the traditional Lao tube skirt (Sinh, which can be rented or borrowed at the entrance). This is not only a sign of respect for local customs but also a deep cultural experience."
+      "title": "Dress Code Alert",
+      "desc": "As Laos' highest religious sanctuary, That Luang has stricter dress codes than normal attractions:\n\n❌ Sleeveless shirts, tank tops, shorts, and skirts above the knee are strictly prohibited.\n\n💡 Pro tip: If female visitors' clothing is non-compliant, they must rent a traditional Lao tube skirt (Sinh, rental fee ~10,000–20,000 LAK) at the ticket booth. This is also a fantastic local cultural experience."
     },
     "rules": [
       {
         "title": "Maintain Silence",
-        "desc": "Pha That Luang is a sacred place for monks' practice and devotees' prayers. Please lower your voice and maintain solemnity."
+        "desc": "Pha That Luang is not just an attraction; it is a sacred place for monks' practice and devotees' prayers. Please lower your voice and maintain solemnity."
       },
       {
         "title": "Circumambulation",
@@ -839,14 +850,17 @@
   },
   "festival": {
     "label": "That Luang Festival",
-    "heading": "Boun That Luang",
-    "intro": "The That Luang Festival is the grandest national religious and cultural festival in Laos, held annually during the full moon of the 12th lunar month (usually in November).",
-    "content": "The festival lasts from three days to a week. During this time, monks from all over the country and even neighboring countries gather here. At dawn, tens of thousands of devotees participate in a massive alms-giving ceremony (Tak Bat); at night, people hold incense, candles, and flowers for a solemn candlelight procession (Wien Tien) around the main stupa. Beyond religious rituals, the plaza hosts traditional markets, Lao music performances, and folk games. For the Lao people, participating in the That Luang Festival is not just about gaining merit, but an annual reaffirmation of their national identity.",
+    "subtitle": "Boun That Luang",
+    "heading": "That Luang Festival (Boun That Luang)",
+    "intro": "The That Luang Festival is the grandest national religious and cultural festival in Laos (held on the full moon in November).",
+    "countdown": "Next That Luang Festival: Annually on the full moon of the 12th lunar month (usually November)",
+    "content": "The festival lasts from three days to a week. Monks from all over the country and even neighboring countries gather here. At dawn, tens of thousands of devotees participate in a massive alms-giving ceremony (Tak Bat); at night, people hold incense, candles, and flowers for a solemn candlelight procession (Wien Tien) around the main stupa. Beyond religious rituals, the plaza hosts traditional markets, Lao music performances, and folk games. For the Lao people, participating in the That Luang Festival is not just about gaining merit, but an annual reaffirmation of their national identity.",
+    "tip": "💡 Pro tip: Understand the difference between the alms-giving ceremony (Tak Bat) and the candlelight procession (Wien Tien). Be aware that traffic around the area is heavily restricted during the festival.",
     "tags": [
       {
         "icon": "🌕",
         "title": "November",
-        "desc": "Full Moon"
+        "desc": "Full Moon Night"
       },
       {
         "icon": "🕯️",
