@@ -14,6 +14,13 @@ const history = messages.history;
     <h2 class="font-display font-semibold text-3xl md:text-5xl text-ivory mt-2">{history.heading}</h2>
     <p class="mt-4 max-w-2xl text-ivory/80">{history.intro}</p>
 
+    {history.emblem && (
+      <div class="mt-8 mb-12 p-6 bg-gold/10 border border-gold/30 rounded-lg max-w-3xl">
+        <h3 class="font-display text-xl text-goldBright mb-2">{history.emblem.tag}</h3>
+        <p class="text-ivory/90 leading-relaxed">{history.emblem.text}</p>
+      </div>
+    )}
+
     <div class="mt-12 mb-16">
       <Timeline items={history.blocks} />
     </div>

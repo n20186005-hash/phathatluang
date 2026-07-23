@@ -19,7 +19,7 @@ const etiquette = messages.etiquette;
           <span class="text-4xl">👗</span>
           <h3 class="font-display text-2xl text-goldBright">{etiquette.dressCode.title}</h3>
         </div>
-        <p class="text-ivory/85 leading-relaxed">{etiquette.dressCode.desc}</p>
+        <p class="text-ivory/85 leading-relaxed" set:html={etiquette.dressCode.desc.replace(/\n/g, '<br/>')} />
       </div>
 
       <!-- Rules -->

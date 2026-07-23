@@ -17,8 +17,8 @@ const faqs = (messages && messages.guide && messages.guide.faqs) ? messages.guid
 const jsonLd = [
   {
     '@context': 'https://schema.org',
-    '@type': 'TouristAttraction',
-    name: siteConfig.name[lang],
+    '@type': ['TouristAttraction', 'LandmarksOrHistoricalBuildings'],
+    name: 'Pha That Luang',
     description,
     image: `${siteConfig.domain}/gallery/${siteConfig.galleryPrefix}1.jpg`,
     url: canonical,
@@ -29,8 +29,8 @@ const jsonLd = [
     },
     geo: {
       '@type': 'GeoCoordinates',
-      latitude: siteConfig.coords.lat,
-      longitude: siteConfig.coords.lng,
+      latitude: 17.9766,
+      longitude: 102.6364,
     },
     aggregateRating: {
       '@type': 'AggregateRating',
@@ -40,9 +40,10 @@ const jsonLd = [
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-    opens: '08:00',
-    closes: '17:00',
+        dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '08:00',
+        closes: '17:00',
+        description: '中午可能短暂关闭，请以现场为准',
       },
     ],
     sameAs: siteConfig.sameAs,
