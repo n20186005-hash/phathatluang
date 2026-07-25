@@ -90,11 +90,21 @@ const guideImgs = [
       <div class="rounded-2xl border border-gold/30 bg-white/50 p-6">
         <span class="font-display text-gold text-2xl">{guide.transport.tag}</span>
         <h3 class="font-display text-xl text-teak mt-1 mb-3">{guide.transport.title}</h3>
+        {(guide.transport.stepsTitle || guide.transport.stepsLabel) && (
+          <p class="mb-2 text-sm font-semibold text-gold">{guide.transport.stepsTitle || guide.transport.stepsLabel}</p>
+        )}
         <ul class="space-y-3 text-sm">
           {guide.transport.items.map((it) => (
             <li>
               <div class="font-semibold text-teak">{it.title}</div>
               <div class="text-ink/70">{it.desc}</div>
+              {it.steps && it.steps.length > 0 && (
+                <ol class="mt-2 space-y-1.5 text-ink/70 list-decimal list-inside marker:text-gold font-medium">
+                  {it.steps.map((s) => (
+                    <li class="pl-1 leading-relaxed">{s}</li>
+                  ))}
+                </ol>
+              )}
             </li>
           ))}
         </ul>

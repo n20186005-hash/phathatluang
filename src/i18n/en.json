@@ -600,10 +600,19 @@
     "transport": {
       "tag": "🚌 Getting There",
       "title": "How to Reach Pha That Luang",
+      "stepsTitle": "Airport → Pha That Luang · step by step",
+      "stepsLabel": "Step-by-step",
       "items": [
         {
           "title": "From Wattay International Airport (VTE)",
-          "desc": "Wattay International Airport is about 7-8 km from Pha That Luang. Taking an airport taxi or using ride-hailing apps like Loca/Grab takes about 20-30 minutes, costing around 100,000–150,000 LAK."
+          "desc": "Wattay International Airport is about 7-8 km from Pha That Luang. Allow roughly 20-30 minutes, costing around 100,000–150,000 LAK.",
+          "steps": [
+            "After collecting your luggage, follow the 'Arrivals' signs out to the airport taxi stand or the arrivals-hall exit.",
+            "We recommend a ride-hailing app: Loca is the most popular in Vientiane (Grab works in some areas too). Set the destination to 'Pha That Luang' and the driver will follow GPS.",
+            "Alternatively, buy a ticket at the official Airport Taxi Counter, tell them your destination, and agree on a fare of about 100,000–150,000 LAK (roughly 5–7 USD).",
+            "The trip is about 7-8 km, mostly along Route 13 / 23 Singha Road, taking around 20-30 minutes (longer in rush hour).",
+            "Get off at the main plaza entrance. To enter the inner cloister, buy a ticket at the booth (about 30,000 LAK for foreign visitors); women not dressed appropriately can rent a Sinh skirt at the entrance."
+          ]
         },
         {
           "title": "From City Center / Patuxay",
