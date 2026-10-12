@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Pha That Luang Vientiane — National Symbol and Spiritual Core of Laos",
-    "description": "An independent, non-profit visitor guide to Pha That Luang: Laos' highest symbol of sovereignty and national identity. Featuring the 45-meter golden stupa, King Setthathirath statue, and That Luang Festival guide — opening hours, transport, and practical tips.",
+    "title": "Pha That Luang Vientiane – Tickets, Hours & Visitor Guide",
+    "description": "Plan your visit to Pha That Luang, Vientiane's famous golden stupa. Explore opening hours, admission fees, history, dress code, directions and practical tips.",
     "schemaOpeningHoursDesc": "May close briefly at noon, please check on-site",
     "schemaName": "Pha That Luang"
   },
@@ -13,7 +13,8 @@
     "food": "Nearby Food",
     "gallery": "Gallery",
     "reviews": "Reviews",
-    "map": "Map"
+    "map": "Map",
+    "guides": "In-Depth Guides"
   },
   "hero": {
     "eyebrow": "Vientiane · Laos | National Symbol & Spiritual Core",
@@ -23,8 +24,8 @@
     "slogan": "Where the golden lotus blooms, witnessing a millennium of Lan Xang's light and shadows.",
     "cta1": "Plan your trip",
     "cta2": "Getting there",
-    "rating": "4.8",
-    "reviewCount": "12,000",
+    "rating": "4.5",
+    "reviewCount": "7,715",
     "viewLocation": "View on Google Maps",
     "boardCategory": "Vientiane Landmark",
     "boardTitle": "Pha That Luang",
@@ -291,71 +292,72 @@
   },
   "reviews": {
     "label": "Reviews",
-    "heading": "What Visitors Say",
-    "intro": "A glimpse of recent visitor impressions (summarized from public travel reviews).",
-    "disclaimer": "Based on public reviews · not officially endorsed",
-    "declaration": "Reviews summarized from independent travel platforms for reference only",
-    "featured": [
+    "heading": "Visitor Ratings & Impressions",
+    "intro": "The current Google Maps rating snapshot for Pha That Luang, plus an editorial summary of what visitors commonly mention.",
+    "ratingSource": "Google Maps · checked October 2026",
+    "snapshotTitle": "Rating snapshot",
+    "snapshotNote": "Ratings and review counts change over time. This snapshot was verified in October 2026 — open the Google Maps listing for live, individual reviews.",
+    "commonlyMentionedTitle": "What visitors commonly mention",
+    "commonlyMentionedIntro": "Recurring themes summarised by our editors from public feedback — not quotes from individual reviewers.",
+    "points": [
       {
-        "text": "The absolute landmark of Laos! The golden stupa at sunset is breathtaking and full of sacred power.",
-        "source": "★ 5.0 · Traveler review"
+        "tag": "Golden Stupa",
+        "text": "The gold-leaf main stupa, especially in late-afternoon light, is the photo visitors remember most."
       },
       {
-        "text": "The giant reclining Buddha at Wat That Luang Tai is very impressive, and the whole area is peaceful and solemn.",
-        "source": "★ 5.0 · Visitor note"
+        "tag": "Reclining Buddha",
+        "text": "The giant reclining Buddha at Wat That Luang Tai is repeatedly described as impressive and worth the short walk."
+      },
+      {
+        "tag": "Morning visits",
+        "text": "Visitors recommend arriving early to avoid the midday heat and to see local devotees at prayer."
+      },
+      {
+        "tag": "Dress code",
+        "text": "Shoulders and knees must be covered; renting a sinh skirt at the entrance is a common workaround."
+      },
+      {
+        "tag": "Getting there",
+        "text": "A short tuk-tuk or ride-hail trip from central Vientiane is the usual way visitors arrive."
+      },
+      {
+        "tag": "Crowds",
+        "text": "Holidays and the That Luang Festival are busy, while the large plaza keeps the site comfortable on ordinary days."
       }
     ],
+    "declaration": "We do not republish individual reviews. The themes above are an editorial summary for reference only and are not officially endorsed by the site.",
+    "viewLocation": "View on Google Maps"
+  },
+  "topicLinks": {
+    "label": "In-Depth Guides",
+    "heading": "In-Depth Topic Guides",
+    "intro": "Dedicated pages on Pha That Luang tickets, opening hours, the festival, and history.",
     "items": [
       {
-        "text": "[Must see: Golden Stupa] Brilliantly golden, representing the soul of Laos. Highly recommended!",
-        "rating": "5",
-        "name": "Ana",
-        "date": "Mar 2026"
+        "title": "Visiting Guide",
+        "desc": "On-site route, suggested duration, dress code and facilities.",
+        "href": "/en/visiting-guide/",
+        "cta": "Read guide"
       },
       {
-        "text": "[Reclining Buddha] The giant Buddha in the adjacent temple is huge and peaceful, worth a look.",
-        "rating": "5",
-        "name": "Tom",
-        "date": "Feb 2026"
+        "title": "Entrance Fee & Hours",
+        "desc": "Inner-cloister ticket, free areas and opening times (checked Oct 2026).",
+        "href": "/en/entrance-fee-opening-hours/",
+        "cta": "See details"
       },
       {
-        "text": "[Morning visit] Come early to beat the heat and see locals praying.",
-        "rating": "4",
-        "name": "Lina",
-        "date": "Jan 2026"
+        "title": "That Luang Festival",
+        "desc": "Festival dates, rituals and visitor tips.",
+        "href": "/en/that-luang-festival/",
+        "cta": "Learn about the festival"
       },
       {
-        "text": "[History] Learning about the Buddhist cosmology behind the architecture was fascinating.",
-        "rating": "4",
-        "name": "Wei",
-        "date": "Feb 2026"
-      },
-      {
-        "text": "[Photography] The evening light hitting the golden stupa makes for cinematic shots!",
-        "rating": "5",
-        "name": "Ken",
-        "date": "Dec 2025"
-      },
-      {
-        "text": "[Transport] Very close to the city center, just a few minutes by Tuk-Tuk.",
-        "rating": "4",
-        "name": "Sora",
-        "date": "Jan 2026"
-      },
-      {
-        "text": "[Dress code] You must wear long pants/skirts. Renting a Sinh at the entrance was a great experience.",
-        "rating": "5",
-        "name": "Pim",
-        "date": "Mar 2026"
-      },
-      {
-        "text": "[Crowds] Bustling on holidays, but the plaza is huge so it doesn't feel too crowded.",
-        "rating": "4",
-        "name": "Dan",
-        "date": "Feb 2026"
+        "title": "History & Architecture",
+        "desc": "From the legend to King Setthathirath's rebuild, explained.",
+        "href": "/en/history-architecture/",
+        "cta": "Read history"
       }
-    ],
-    "viewLocation": "View on Google Maps"
+    ]
   },
   "sources": {
     "label": "Sources",
@@ -370,7 +372,7 @@
       }
     ],
     "factTitle": "Facts & Data",
-    "factText": "Ratings, opening hours, and coordinates are compiled from public sources and may change — please verify on-site before your trip.",
+    "factText": "Ratings, opening hours, ticket prices and coordinates are compiled from public sources and verified in October 2026, but may change — please verify on-site before your trip.",
     "correctionTitle": "Found a mistake?",
     "correctionText": "We are a small non-profit team. If there is any incorrect or outdated information, please let us know and we will fix it.",
     "correctionMailto": "mailto:n20186005@gmail.com",
@@ -384,8 +386,8 @@
     "stats": [
       {
         "tag": "Rating",
-        "value": "4.8 ★",
-        "sub": "from 12,000 reviews"
+        "value": "4.5 ★",
+        "sub": "from 7,715 Google reviews · Oct 2026"
       },
       {
         "tag": "Opens",
@@ -438,6 +440,22 @@
       {
         "label": "Map",
         "href": "#map"
+      },
+      {
+        "label": "Visitor Guide",
+        "href": "/en/visiting-guide/"
+      },
+      {
+        "label": "Entrance Fee & Hours",
+        "href": "/en/entrance-fee-opening-hours/"
+      },
+      {
+        "label": "That Luang Festival",
+        "href": "/en/that-luang-festival/"
+      },
+      {
+        "label": "History & Architecture",
+        "href": "/en/history-architecture/"
       }
     ],
     "noteTitle": "Good to Know",

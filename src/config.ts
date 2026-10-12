@@ -24,9 +24,10 @@ export const siteConfig = {
   phone: '',
   phoneDisplay: '',
 
-  // 评分与评论数（Google 商家资料）
+  // 评分与评论数（Google 商家资料，2026-10 核实：4.5 / 7,715）
   rating: 4.5,
-  reviewCount: '7,523',
+  reviewCount: '7,715',
+  ratingChecked: 'October 2026',
 
   // 实时天气/日落 API 坐标（Pha That Luang, Vientiane, Laos）
   coords: {
@@ -64,6 +65,14 @@ export const siteConfig = {
         zh: '老挝国家旅游局',
       },
       url: 'https://www.tourismlaos.org',
+    },
+    {
+      name: {
+        lo: 'ຂ່າວສານປະຊາທິປະໄຕ (KPL)',
+        en: 'Khaosan Pathet Lao (KPL) — Lao News Agency',
+        zh: '老挝通讯社 KPL',
+      },
+      url: 'https://kpl.gov.la',
     },
     {
       name: {

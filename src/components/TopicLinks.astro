@@ -1,0 +1,31 @@
+---
+interface Props {
+  messages: Record<string, any>;
+}
+const { messages } = Astro.props;
+const t = messages.topicLinks;
+---
+
+<section id="guides" class="bg-teakDeep/40 py-14">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="mb-8">
+      <p class="text-gold text-sm tracking-widest uppercase mb-2">{t.label}</p>
+      <h2 class="font-display text-2xl md:text-3xl text-goldBright">{t.heading}</h2>
+      <p class="text-ivory/75 mt-2 max-w-2xl">{t.intro}</p>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+      {t.items.map((item: any) => (
+        <a
+          href={item.href}
+          class="block bg-teak rounded-xl border border-gold/15 p-5 hover:border-gold/50 hover:bg-teakDeep transition-colors group"
+        >
+          <h3 class="font-display text-lg text-gold mb-2 group-hover:text-goldBright transition-colors">
+            {item.title}
+          </h3>
+          <p class="text-ivory/75 text-sm leading-relaxed mb-4">{item.desc}</p>
+          <span class="text-goldBright text-sm font-medium">{item.cta} →</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

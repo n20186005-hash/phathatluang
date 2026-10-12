@@ -8,13 +8,22 @@ interface Props {
   title: string;
   description: string;
   messages: Record<string, any>;
+  /** Override the canonical URL (used by topic pages). */
+  canonical?: string;
+  /** Override hreflang alternates. Pass `null` to omit them. */
+  alternates?: { hreflang: string; href: string }[] | null;
+  /** Override the JSON-LD graph entirely (used by topic pages). */
+  jsonLd?: any[];
 }
-const { lang, title, description, messages } = Astro.props;
-const canonical = `${siteConfig.domain}/${lang}/`;
+const { lang, title, description, messages, canonical: canonicalOverride, alternates: alternatesOverride, jsonLd: jsonLdOverride } = Astro.props;
+const canonical = canonicalOverride ?? `${siteConfig.domain}/${lang}/`;
+const alternates = alternatesOverride === undefined
+  ? [...languagesList.map((l) => ({ hreflang: htmlLang[l], href: `${siteConfig.domain}/${l}/` })), { hreflang: 'x-default', href: `${siteConfig.domain}/lo/` }]
+  : alternatesOverride;
 
 const faqs = (messages && messages.guide && messages.guide.faqs) ? messages.guide.faqs : [];
 
-const jsonLd = [
+const defaultJsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': ['TouristAttraction', 'LandmarksOrHistoricalBuildings'],
@@ -31,11 +40,6 @@ const jsonLd = [
       '@type': 'GeoCoordinates',
       latitude: 17.9766,
       longitude: 102.6364,
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: siteConfig.rating,
-      reviewCount: siteConfig.reviewCount.replace(/,/g, ''),
     },
     openingHoursSpecification: [
       {
@@ -58,6 +62,7 @@ const jsonLd = [
     })),
   },
 ];
+const jsonLd = jsonLdOverride ?? defaultJsonLd;
 ---
 
 <!doctype html>
@@ -76,10 +81,9 @@ const jsonLd = [
     <meta property="og:image" content={`${siteConfig.domain}/gallery/${siteConfig.galleryPrefix}1.jpg`} />
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary_large_image" />
-    {languagesList.map((l) => (
-      <link rel="alternate" hreflang={htmlLang[l]} href={`${siteConfig.domain}/${l}/`} />
+    {alternates && alternates.map((a) => (
+      <link rel="alternate" hreflang={a.hreflang} href={a.href} />
     ))}
-    <link rel="alternate" hreflang="x-default" href={`${siteConfig.domain}/lo/`} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

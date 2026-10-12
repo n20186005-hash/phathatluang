@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "塔銮寺（Pha That Luang Vientiane）— 万象老挝国家象征与信仰核心",
-    "description": "一份独立、非营利的塔銮寺（Pha That Luang）游览指南：老挝最高的主权与民族认同象征，45米金色主塔、塞塔提拉王雕像与塔銮节指南——开放时间、交通方式与实用建议。",
+    "title": "塔銮寺（Pha That Luang）｜老挝万象门票、开放时间与交通攻略",
+    "description": "老挝万象塔銮寺旅游攻略：了解塔銮历史、门票价格、开放时间、交通路线、参观着装要求、拍照位置与塔銮节信息，出发前轻松做好游览计划。",
     "schemaOpeningHoursDesc": "中午可能短暂关闭，请以现场为准",
     "schemaName": "塔銮寺"
   },
@@ -13,7 +13,8 @@
     "food": "附近美食",
     "gallery": "相册",
     "reviews": "评价",
-    "map": "地图"
+    "map": "地图",
+    "guides": "深度指南"
   },
   "hero": {
     "eyebrow": "万象 · 老挝 | 老挝国家象征与信仰核心",
@@ -23,8 +24,8 @@
     "slogan": "金莲绽放之地，见证千载澜沧的光影与沧桑。",
     "cta1": "规划行程",
     "cta2": "如何到达",
-    "rating": "4.8",
-    "reviewCount": "12,000",
+    "rating": "4.5",
+    "reviewCount": "7,715",
     "viewLocation": "在 Google 地图上查看",
     "boardCategory": "万象地标",
     "boardTitle": "塔銮寺",
@@ -291,71 +292,72 @@
   },
   "reviews": {
     "label": "评价",
-    "heading": "游客怎么说",
-    "intro": "近期游客印象一瞥（摘自公开旅行评价）。",
-    "disclaimer": "基于公开评价 · 非官方背书",
-    "declaration": "评价整理自独立旅行平台，仅供参考",
-    "featured": [
+    "heading": "游客评分与印象",
+    "intro": "塔銮寺在 Google Maps 上的评分快照，以及我们对游客常提及内容的编辑摘要。",
+    "ratingSource": "Google Maps · 2026年10月核实",
+    "snapshotTitle": "评分快照",
+    "snapshotNote": "评分与评论数量会随时间变化。本快照于 2026 年 10 月核实——请打开 Google Maps 条目查看实时、逐条的真实评价。",
+    "commonlyMentionedTitle": "游客常提及的内容",
+    "commonlyMentionedIntro": "以下是我们根据公开反馈总结的高频主题——并非个别游客的原话引用。",
+    "points": [
       {
-        "text": "老挝的绝对地标！夕阳下金色的佛塔令人叹为观止，充满了神圣的力量。",
-        "source": "★ 5.0 · 旅客评价"
+        "tag": "金色主塔",
+        "text": "金箔包裹的主塔，尤其在傍晚光线下，是游客印象最深的画面。"
       },
       {
-        "text": "南塔銮寺的巨型卧佛非常震撼，整个区域宁静而庄严。",
-        "source": "★ 5.0 · 游客留言"
+        "tag": "卧佛",
+        "text": "南塔銮寺（That Luang Tai）的巨型卧佛，常被形容为壮观且值得顺道一游。"
+      },
+      {
+        "tag": "清晨游览",
+        "text": "不少游客建议早到，既能避开中午高温，也能看到本地信众礼佛。"
+      },
+      {
+        "tag": "着装要求",
+        "text": "须遮肩、盖膝；入口可租用筒裙（sinh），是常见的解法。"
+      },
+      {
+        "tag": "如何到达",
+        "text": "从万象市中心乘 Tuk-Tuk 或叫车，是游客常用的到达方式。"
+      },
+      {
+        "tag": "人流",
+        "text": "节假日与塔銮节期间很热闹，但广场很大，平日并不会觉得拥挤。"
       }
     ],
+    "declaration": "我们不转载个别游客评价。以上主题仅供编辑性参考，并非官方背书。",
+    "viewLocation": "在 Google 地图上查看"
+  },
+  "topicLinks": {
+    "label": "深度指南",
+    "heading": "英文深度专题",
+    "intro": "关于塔銮寺门票、开放时间、节庆与历史的专题页面（英文）。",
     "items": [
       {
-        "text": "[必看：金色主塔] 金碧辉煌，代表了老挝的灵魂，强烈推荐！",
-        "rating": "5",
-        "name": "Ana",
-        "date": "2026 年 3 月"
+        "title": "游览指南",
+        "desc": "园区动线、建议时长、着装与设施。",
+        "href": "/en/visiting-guide/",
+        "cta": "阅读指南"
       },
       {
-        "text": "[卧佛] 旁边寺庙里的卧佛巨大而安宁，值得一看。",
-        "rating": "5",
-        "name": "Tom",
-        "date": "2026 年 2 月"
+        "title": "门票与开放时间",
+        "desc": "内回廊门票、免费区域与开放时段（2026年10月核实）。",
+        "href": "/en/entrance-fee-opening-hours/",
+        "cta": "查看详情"
       },
       {
-        "text": "[清晨游] 早上来避开高温，还能看到本地信徒祈祷。",
-        "rating": "4",
-        "name": "Lina",
-        "date": "2026 年 1 月"
+        "title": "塔銮节",
+        "desc": "节庆时间、仪式与参观建议。",
+        "href": "/en/that-luang-festival/",
+        "cta": "了解节庆"
       },
       {
-        "text": "[历史] 了解了佛教宇宙观的建筑设计，非常有意思。",
-        "rating": "4",
-        "name": "Wei",
-        "date": "2026 年 2 月"
-      },
-      {
-        "text": "[摄影] 傍晚时分的光线打在金塔上，能拍出大片！",
-        "rating": "5",
-        "name": "Ken",
-        "date": "2025 年 12 月"
-      },
-      {
-        "text": "[交通] 离市中心很近，打个 Tuk-Tuk 几分钟就到了。",
-        "rating": "4",
-        "name": "Sora",
-        "date": "2026 年 1 月"
-      },
-      {
-        "text": "[着装] 必须穿长裤长裙，门口可以租筒裙，体验很好。",
-        "rating": "5",
-        "name": "Pim",
-        "date": "2026 年 3 月"
-      },
-      {
-        "text": "[人流] 节假日比较热闹，广场很大不会觉得太拥挤。",
-        "rating": "4",
-        "name": "Dan",
-        "date": "2026 年 2 月"
+        "title": "历史与建筑",
+        "desc": "从传说到塞塔提拉王重建的结构解读。",
+        "href": "/en/history-architecture/",
+        "cta": "阅读历史"
       }
-    ],
-    "viewLocation": "在 Google 地图上查看"
+    ]
   },
   "sources": {
     "label": "来源",
@@ -370,7 +372,7 @@
       }
     ],
     "factTitle": "事实与数据",
-    "factText": "评分、开放时间与坐标整理自公开来源，可能变动——出行前请在现场核实。",
+    "factText": "评分、开放时间、门票价格与坐标整理自公开来源，已于 2026 年 10 月核实，但可能变动——出行前请在现场核实。",
     "correctionTitle": "发现错误？",
     "correctionText": "我们是一个小型非营利团队。若有任何错误或过时信息，请告知，我们会修正。",
     "correctionMailto": "mailto:n20186005@gmail.com",
@@ -384,8 +386,8 @@
     "stats": [
       {
         "tag": "评分",
-        "value": "4.8 ★",
-        "sub": "来自 12,000 条评价"
+        "value": "4.5 ★",
+        "sub": "来自 Google 7,715 条评价 · 2026年10月"
       },
       {
         "tag": "开放",
@@ -438,6 +440,22 @@
       {
         "label": "地图",
         "href": "#map"
+      },
+      {
+        "label": "游览指南（英文）",
+        "href": "/en/visiting-guide/"
+      },
+      {
+        "label": "门票与时间（英文）",
+        "href": "/en/entrance-fee-opening-hours/"
+      },
+      {
+        "label": "塔銮节（英文）",
+        "href": "/en/that-luang-festival/"
+      },
+      {
+        "label": "历史建筑（英文）",
+        "href": "/en/history-architecture/"
       }
     ],
     "noteTitle": "须知",
