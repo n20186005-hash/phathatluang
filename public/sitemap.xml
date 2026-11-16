@@ -381,4 +381,67 @@
     <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/lao-textile-museum/" />
     <changefreq>monthly</changefreq><priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/wat-that-luang-tai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-that-luang-tai/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-that-luang-tai/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-that-luang-tai/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/wat-that-luang-tai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-that-luang-tai/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-that-luang-tai/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-that-luang-tai/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/wat-that-luang-tai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-that-luang-tai/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-that-luang-tai/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-that-luang-tai/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/wat-that-luang-neua/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-that-luang-neua/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-that-luang-neua/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-that-luang-neua/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/wat-that-luang-neua/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-that-luang-neua/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-that-luang-neua/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-that-luang-neua/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/wat-that-luang-neua/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-that-luang-neua/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-that-luang-neua/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-that-luang-neua/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/phat-tich-temple/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/phat-tich-temple/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/phat-tich-temple/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/phat-tich-temple/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/phat-tich-temple/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/phat-tich-temple/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/phat-tich-temple/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/phat-tich-temple/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/phat-tich-temple/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/phat-tich-temple/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/phat-tich-temple/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/phat-tich-temple/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
 </urlset>

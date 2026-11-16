@@ -1,6 +1,7 @@
 import type { NearbyLang } from './nearby';
 import { additionalExtras } from './nearbyExpansion';
 import { moreNearbyExtras } from './nearbyExpansion2';
+import { templeClusterExtras } from './nearbyExpansion3';
 
 type Extra = { management: string; visit: string[]; transport: string[]; photo: string[]; stay: string; gallery: { file: string; source: string; alt: string }[] };
 export const nearbyExtras: Record<string, Record<NearbyLang, Extra>> = {
@@ -32,3 +33,4 @@ nearbyExtras['that-dam-black-stupa'] = {
 };
 Object.assign(nearbyExtras, additionalExtras);
 Object.assign(nearbyExtras, moreNearbyExtras);
+Object.assign(nearbyExtras, templeClusterExtras);
