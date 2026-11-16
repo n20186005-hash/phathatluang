@@ -26,6 +26,8 @@ const ui = {
 }[lang];
 const description = `${data.intro} ${place.address}`;
 const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapQuery)}`;
+const feeLabel = place.admissionLak ? ({ en: `LAK ${place.admissionLak.toLocaleString('en-US')} per person (tourism listing)`, zh: `每人 ${place.admissionLak.toLocaleString('en-US')} 基普（旅游部门资料）`, lo: `${place.admissionLak.toLocaleString('en-US')} ກີບ/ຄົນ (ຂໍ້ມູນທ່ອງທ່ຽວ)` }[lang]) : ui.costNote;
+const scheduleLabel = place.officialHours ? `${place.officialHours.replace(' (daily)', '')} · ${lang === 'en' ? 'daily' : lang === 'zh' ? '每日' : 'ທຸກມື້'}` : ui.hoursNote;
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: place.name, description: data.intro, url: canonical, address: { '@type': 'PostalAddress', streetAddress: place.address, addressCountry: 'LA' }, hasMap: mapUrl },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -44,6 +46,7 @@ const jsonLd = [
       <p class="text-gold text-sm uppercase tracking-widest mb-3">{ui.nearby} · Vientiane, Laos</p>
       <h1 class="font-display text-3xl md:text-5xl text-goldBright mb-3">{data.title}</h1>
       <p class="text-gold text-lg mb-5">{data.tagline}</p>
+      <div class="flex flex-wrap gap-3 text-sm text-ivory/80 mb-5"><span class="border border-gold/30 rounded-full px-3 py-1">{scheduleLabel}</span><span class="border border-gold/30 rounded-full px-3 py-1">{feeLabel}</span><span class="border border-gold/30 rounded-full px-3 py-1">Vientiane, Laos</span><a href={mapUrl} target="_blank" rel="noopener noreferrer" class="border border-gold/30 rounded-full px-3 py-1 hover:text-goldBright">{lang === 'zh' ? 'Google 地图游客评价' : lang === 'lo' ? 'ຄຳຄິດເຫັນ Google Maps' : 'Google Maps visitor reviews'} ↗</a></div>
       <p class="text-ivory/85 text-lg leading-relaxed mb-5">{data.intro}</p>
       <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="inline-flex bg-gold text-teak font-semibold px-5 py-2.5 rounded-full hover:bg-goldBright">{ui.map} ↗</a>
       <figure class="mt-8 rounded-xl overflow-hidden border border-gold/20"><img src={`/nearby/${extra.gallery[0].file}`} alt={extra.gallery[0].alt} class="w-full max-h-[560px] object-cover" loading="eager" decoding="async" /></figure>
@@ -53,11 +56,12 @@ const jsonLd = [
         <h2 class="font-display text-2xl text-gold mb-5">{ui.basics}</h2>
         <dl class="grid sm:grid-cols-2 gap-5 text-sm">
           <div><dt class="text-gold font-semibold mb-1">{ui.location}</dt><dd>{place.address}</dd></div>
-          <div><dt class="text-gold font-semibold mb-1">{ui.hours}</dt><dd>{place.officialHours || ui.hoursNote} · {ui.hoursNote}</dd></div>
-          <div><dt class="text-gold font-semibold mb-1">{ui.cost}</dt><dd>{ui.costNote}</dd></div>
+          <div><dt class="text-gold font-semibold mb-1">{ui.hours}</dt><dd>{scheduleLabel} · {ui.hoursNote}</dd></div>
+          <div><dt class="text-gold font-semibold mb-1">{ui.cost}</dt><dd>{feeLabel} · {ui.costNote}</dd></div>
           <div><dt class="text-gold font-semibold mb-1">Google Maps</dt><dd><a href={mapUrl} target="_blank" rel="noopener noreferrer" class="text-goldBright underline">{ui.map}</a></dd></div>
         </dl>
       </section>
+      <section class="mb-10 grid md:grid-cols-2 gap-5"><div class="border border-gold/20 rounded-xl p-6"><h2 class="font-display text-2xl text-gold mb-3">{ui.hours}</h2><p class="text-ivory/85">{scheduleLabel}</p><p class="text-ivory/65 text-sm mt-3">{ui.hoursNote}</p></div><div class="border border-gold/20 rounded-xl p-6"><h2 class="font-display text-2xl text-gold mb-3">{ui.cost}</h2><p class="text-ivory/85">{feeLabel}</p><p class="text-ivory/65 text-sm mt-3">{ui.costNote}</p></div></section>
       <section class="mb-10"><h2 class="font-display text-2xl text-gold mb-4">{ui.history}</h2><p class="leading-relaxed text-ivory/85">{data.history}</p></section>
       <section class="mb-10"><h2 class="font-display text-2xl text-gold mb-4">{ui.transport}</h2><ul class="list-disc pl-6 space-y-2 text-ivory/85">{extra.transport.map(t => <li>{t}</li>)}</ul><a href={mapUrl} target="_blank" rel="noopener noreferrer" class="mt-4 inline-block text-goldBright underline">{ui.map} ↗</a></section>
       <section class="mb-10"><h2 class="font-display text-2xl text-gold mb-4">{ui.design}</h2><p class="leading-relaxed text-ivory/85 mb-4">{data.architecture}</p><h3 class="text-lg text-goldBright mb-3">{ui.highlights}</h3><ul class="list-disc pl-6 space-y-2 text-ivory/85">{data.highlights.map(t => <li>{t}</li>)}</ul></section>
@@ -66,8 +70,10 @@ const jsonLd = [
       <section class="mb-10"><h2 class="font-display text-2xl text-gold mb-4">{ui.photo}</h2><ul class="list-disc pl-6 space-y-2 text-ivory/85">{extra.photo.map(t => <li>{t}</li>)}</ul></section>
       <section class="mb-10"><h2 class="font-display text-2xl text-gold mb-4">{ui.gallery}</h2><div class="grid sm:grid-cols-2 gap-4">{extra.gallery.map(g => <figure class="rounded-lg overflow-hidden bg-teakDeep/70 border border-gold/15"><img src={`/nearby/${g.file}`} alt={g.alt} loading="lazy" decoding="async" class="w-full h-64 object-cover" /><figcaption class="px-4 py-3 text-sm text-ivory/70">{g.alt}</figcaption></figure>)}</div></section>
       <section class="mb-10"><h2 class="font-display text-2xl text-gold mb-4">{ui.stay}</h2><p class="text-ivory/85 leading-relaxed">{extra.stay}</p></section>
+      <section class="mb-10 rounded-xl bg-teakDeep/60 border border-gold/20 p-6"><h2 class="font-display text-2xl text-gold mb-3">{lang === 'zh' ? '游客评价与评分' : lang === 'lo' ? 'ຄຳຄິດເຫັນຂອງນັກທ່ອງທ່ຽວ' : 'Visitor reviews and ratings'}</h2><p class="text-ivory/80 mb-4">{lang === 'zh' ? '游客评分和评价数量会随时间变化，本页未使用未经核实的分数。请在对应景点的 Google 地图页面查看最新公开评价。' : lang === 'lo' ? 'ຄະແນນ ແລະຈຳນວນຄຳຄິດເຫັນອາດປ່ຽນແປງ. ເບິ່ງຂໍ້ມູນຫຼ້າສຸດໃນ Google Maps ຂອງສະຖານທີ່ນີ້.' : 'Ratings and review counts change over time. No unverified score is shown here; open this attraction’s own Google Maps listing for current public reviews.'}</p><a href={mapUrl} target="_blank" rel="noopener noreferrer" class="text-goldBright underline">Google Maps ↗</a></section>
       <section class="mb-10"><h2 class="font-display text-2xl text-gold mb-4">{ui.faq}</h2><div class="space-y-3">{data.faq.map(f => <details class="bg-teakDeep/60 rounded-lg border border-gold/15 p-4"><summary class="cursor-pointer font-medium">{f.q}</summary><p class="mt-3 text-ivory/80">{f.a}</p></details>)}</div></section>
       <section class="mb-10"><h2 class="font-display text-2xl text-gold mb-4">{ui.other}</h2><div class="grid md:grid-cols-2 gap-3">{nearbyPlaces.filter(p => p.slug !== place.slug).map(p => <a href={`/${lang}/attractions/${p.slug}/`} class="rounded-lg border border-gold/20 bg-teakDeep/60 px-5 py-4 text-goldBright hover:border-gold">{p.detail[lang].title} →</a>)}</div></section>
+      <section class="mb-10 border-t border-gold/20 pt-8"><h2 class="font-display text-2xl text-gold mb-3">{lang === 'zh' ? '交通指南：地址与地图' : lang === 'lo' ? 'ແຜນທີ່ ແລະທີ່ຕັ້ງ' : 'Directions, address and map'}</h2><p class="mb-4 text-ivory/85">{place.address}</p><a href={mapUrl} target="_blank" rel="noopener noreferrer" class="inline-flex bg-gold text-teak font-semibold rounded-full px-5 py-2.5 hover:bg-goldBright">{ui.map} ↗</a></section>
       <section class="border-t border-gold/20 pt-8"><h2 class="font-display text-2xl text-gold mb-3">{ui.source}</h2><p class="text-ivory/75 mb-3">{ui.verified}</p><a href={place.source} target="_blank" rel="noopener noreferrer" class="text-goldBright underline">Tourism Laos — Vientiane Capital ↗</a>{place.slug === 'patuxay-victory-monument' && <p class="mt-2"><a href="https://kpl.gov.la/En/detail.aspx?id=82901" target="_blank" rel="noopener noreferrer" class="text-goldBright underline">KPL — Patuxay renovation and city administration ↗</a></p>}<div class="mt-5 text-sm text-ivory/70"><p class="mb-2">{ui.credit} — Wikimedia Commons</p><ul class="space-y-1">{extra.gallery.map(g => <li><a href={`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(g.source)}`} target="_blank" rel="noopener noreferrer" class="text-goldBright underline">{g.source} ↗</a></li>)}</ul></div></section>
     </article>
   </main>

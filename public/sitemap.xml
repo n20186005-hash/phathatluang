@@ -139,4 +139,46 @@
     <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/hor-phra-keo/" />
     <changefreq>monthly</changefreq><priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/wat-sisaket/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-sisaket/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-sisaket/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-sisaket/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/wat-sisaket/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-sisaket/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-sisaket/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-sisaket/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/wat-sisaket/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-sisaket/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-sisaket/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-sisaket/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/that-dam-black-stupa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/that-dam-black-stupa/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/that-dam-black-stupa/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/that-dam-black-stupa/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/that-dam-black-stupa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/that-dam-black-stupa/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/that-dam-black-stupa/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/that-dam-black-stupa/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/that-dam-black-stupa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/that-dam-black-stupa/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/that-dam-black-stupa/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/that-dam-black-stupa/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
 </urlset>

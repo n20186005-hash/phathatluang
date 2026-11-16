@@ -89,6 +89,17 @@ const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: co
           </section>
         ))}
       </div>
+      <section class="mt-12">
+        <h2 class="font-display text-2xl text-gold mb-5">{lang === 'zh' ? '更多万象周边专页' : lang === 'lo' ? 'ສະຖານທີ່ເພີ່ມເຕີມໃນວຽງຈັນ' : 'More Vientiane attraction guides'}</h2>
+        <div class="grid md:grid-cols-2 gap-5">
+          {nearbyPlaces.slice(3).map((place, index) => (
+            <a href={`/${lang}/attractions/${place.slug}/`} class="overflow-hidden rounded-xl bg-teakDeep/60 border border-gold/20 hover:border-gold/50">
+              <img src={`/nearby/${index === 0 ? 'wat-sisaket-1.jpg' : 'that-dam-1.jpg'}`} alt={place.detail[lang].title} loading="lazy" class="w-full h-48 object-cover" />
+              <div class="p-5"><h3 class="font-display text-xl text-goldBright mb-2">{place.detail[lang].title}</h3><p class="text-ivory/80 text-sm mb-3">{place.detail[lang].intro}</p><span class="text-gold">{lang === 'zh' ? '阅读完整指南' : lang === 'lo' ? 'ອ່ານຄູ່ມື' : 'Read the full guide'} →</span></div>
+            </a>
+          ))}
+        </div>
+      </section>
       <section class="mt-12 border-t border-gold/20 pt-8">
         <h2 class="font-display text-2xl text-gold mb-3">{copy.sources}</h2>
         <p class="text-ivory/80 mb-3">{copy.sourceText}</p>
