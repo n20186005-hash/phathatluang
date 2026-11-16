@@ -220,9 +220,9 @@ export const topics: Topic[] = [
   },
   {
     slug: 'that-luang-festival',
-    metaTitle: 'That Luang Festival (Boun That Luang): Dates, Rituals & Visitor Tips',
+    metaTitle: 'Boun That Luang Festival 2026 | Dates, Ceremonies & Vientiane Guide',
     metaDescription:
-      'Everything about the That Luang Festival in Vientiane: when it is held (full moon of the 12th lunar month), the dawn Tak Bat alms-giving, the Wien Tien candlelight procession, and practical tips for visitors.',
+      'Planning for Boun That Luang 2026 in Vientiane? Learn when the full-moon festival takes place, what happens at the stupa and how to confirm ceremony dates and access.',
     h1: 'That Luang Festival (Boun That Luang)',
     intro:
       'Boun That Luang is the largest Buddhist festival in Laos and the high point of the year around Pha That Luang. This page explains when it happens, the key rituals, and how to visit without stress.',
