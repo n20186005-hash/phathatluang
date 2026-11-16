@@ -11,12 +11,13 @@ const notices = {
   lo: 'ເວັບໄຊນີ້ເປັນໂຄງການຂໍ້ມູນທ່ອງທ່ຽວອິດສະຫຼະ. ພວກເຮົາບໍ່ມີຄວາມກ່ຽວຂ້ອງກັບອົງການລັດ ຫຼື ອົງການທາງການໃດໆ.',
 };
 const rights = { en: 'All rights reserved', zh: '版權所有', lo: 'ສະຫງວນລິຂະສິດ' };
+const attractionName = { en: 'Pha That Luang', zh: '塔銮寺', lo: 'ພຣະທາດຫຼວງ' };
 ---
 
 <footer class="bg-teakDeep text-ivory py-8">
   <div class="max-w-7xl mx-auto px-5 flex flex-col gap-5 md:flex-row md:items-start md:justify-between">
     <div class="text-sm text-ivory/70 leading-relaxed space-y-2 md:max-w-xl">
-      <p>© 2026 {footer.brand.name} · {rights[lang]}</p>
+      <p>© 2026 {attractionName[lang]} · {rights[lang]}</p>
       <p>{notices[lang]}</p>
     </div>
     <nav aria-label={footer.navTitle} class="flex flex-wrap gap-x-5 gap-y-2 text-sm md:justify-end md:text-right">
