@@ -55,4 +55,25 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://phathatluang.com/en/nearby-attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/nearby-attractions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://phathatluang.com/zh/nearby-attractions/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/nearby-attractions/" />
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/nearby-attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/nearby-attractions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://phathatluang.com/zh/nearby-attractions/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/nearby-attractions/" />
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/nearby-attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/nearby-attractions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://phathatluang.com/zh/nearby-attractions/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/nearby-attractions/" />
+    <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
 </urlset>

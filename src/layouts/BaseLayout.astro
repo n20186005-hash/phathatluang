@@ -42,13 +42,12 @@ const defaultJsonLd = [
       longitude: 102.6364,
     },
     openingHoursSpecification: [
-      {
+      ...[['08:00', '12:00'], ['13:00', '16:00']].map(([opens, closes]) => ({
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '08:00',
-        closes: '17:00',
-        description: messages.meta?.schemaOpeningHoursDesc || 'May close briefly at noon, please check on-site',
-      },
+        opens,
+        closes,
+      })),
     ],
     sameAs: siteConfig.sameAs,
   },

@@ -27,5 +27,8 @@ const t = messages.topicLinks;
         </a>
       ))}
     </div>
+    <a href={`/${Astro.currentLocale || 'en'}/nearby-attractions/`} class="mt-6 inline-flex text-goldBright hover:underline font-medium">
+      {Astro.currentLocale === 'zh' ? '探索塔銮周边景点 →' : Astro.currentLocale === 'lo' ? 'ສຳຫຼວດສະຖານທີ່ໃກ້ຄຽງ →' : 'Explore nearby Vientiane attractions →'}
+    </a>
   </div>
 </section>

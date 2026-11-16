@@ -10,14 +10,15 @@ const { lang, messages } = Astro.props;
 const h = messages.header;
 
 const navItems = [
-  { label: h.home, href: '#home' },
-  { label: h.about, href: '#about' },
-  { label: h.history, href: '#history' },
-  { label: h.guide, href: '#guide' },
-  { label: h.food, href: '#food' },
-  { label: h.gallery, href: '#gallery' },
-  { label: h.reviews, href: '#reviews' },
-  { label: h.map, href: '#map' },
+  { label: h.home, href: `/${lang}/#home` },
+  { label: h.about, href: `/${lang}/#about` },
+  { label: h.history, href: `/${lang}/#history` },
+  { label: h.guide, href: `/${lang}/#guide` },
+  { label: h.food, href: `/${lang}/#food` },
+  { label: h.gallery, href: `/${lang}/#gallery` },
+  { label: h.reviews, href: `/${lang}/#reviews` },
+  { label: h.map, href: `/${lang}/#map` },
+  { label: lang === 'zh' ? '周边景点' : lang === 'lo' ? 'ສະຖານທີ່ໃກ້ຄຽງ' : 'Nearby', href: `/${lang}/nearby-attractions/` },
   { label: h.guides, href: '/en/visiting-guide/' },
 ];
 

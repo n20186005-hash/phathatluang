@@ -142,7 +142,7 @@ export const topics: Topic[] = [
     slug: 'entrance-fee-opening-hours',
     metaTitle: 'Pha That Luang Entrance Fee & Opening Hours (2026)',
     metaDescription:
-      'How much is entry to Pha That Luang? Current ticket price (~30,000 LAK for the inner cloister), free areas, sinh rental, opening hours 08:00–17:00 and special festival dates — checked October 2026.',
+      'Pha That Luang admission and opening hours: the Lao tourism authority lists 30,000 LAK, Tuesday–Sunday 08:00–12:00 and 13:00–16:00. Verify locally before visiting.',
     h1: 'Pha That Luang Entrance Fee & Opening Hours',
     intro:
       'Practical money-and-time details for visiting Pha That Luang: what the ticket covers, what is free, the daily opening hours, and how festival dates can change the rules. Figures below were checked in October 2026 and may change — confirm at the booth or on the Google Maps listing.',
@@ -168,10 +168,10 @@ export const topics: Topic[] = [
       {
         heading: 'Opening hours',
         body: [
-          'The inner cloister generally opens around 08:00 and closes around 17:00, Tuesday to Sunday.',
-          'A short midday break is possible, and the outer plaza is accessible for longer than the enclosure.',
+          'The Lao tourism authority lists the main stupa visiting hours as 08:00–12:00 and 13:00–16:00, Tuesday to Sunday (closed Monday).',
+          'The surrounding plaza has different access conditions from the ticketed inner enclosure. Ask locally about festival closures and changes.',
         ],
-        note: 'Hours were checked in October 2026. Because a midday closure is sometimes reported, verify on-site or on the Google Maps listing on the day of your visit.',
+        note: 'Source: Tourism Laos, Vientiane Capital (consulted 16 November 2026): https://www.tourismlaos.org/central-provinces/vientiane-capital/. Confirm the posted schedule on the day.',
       },
       {
         heading: 'Special dates & festival entry',
@@ -197,7 +197,7 @@ export const topics: Topic[] = [
       },
       {
         q: 'What are the opening hours of Pha That Luang?',
-        a: 'Roughly 08:00–17:00, Tuesday to Sunday. A midday break is possible, so confirm on-site as times can vary.',
+        a: 'Tourism Laos lists 08:00–12:00 and 13:00–16:00, Tuesday to Sunday, with Monday closed. Confirm any changes at the entrance.',
       },
       {
         q: 'Is Pha That Luang free during the That Luang Festival?',

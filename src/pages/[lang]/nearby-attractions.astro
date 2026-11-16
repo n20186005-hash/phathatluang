@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import en from '../../i18n/en.json';
+import zh from '../../i18n/zh.json';
+import lo from '../../i18n/lo.json';
+import { siteConfig } from '../../config';
+
+export function getStaticPaths() {
+  return ['en', 'zh', 'lo'].map(lang => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as 'en' | 'zh' | 'lo';
+const messages = { en, zh, lo }[lang];
+const copy = {
+  en: {
+    title: 'Attractions Near Pha That Luang | Vientiane Cultural Route',
+    description: 'Explore Patuxay, Wat Si Muang and Hor Phra Keo after Pha That Luang, with historical context, suggested route, visitor tips and individual maps.',
+    eyebrow: 'Vientiane visitor guide', heading: 'Attractions near Pha That Luang',
+    intro: 'The golden stupa is a natural starting point for a culture-focused day in Vientiane. These three distinct places help explain the capital’s national monuments, living Buddhist practice and royal-era religious art.',
+    planning: 'Suggested half-day route', steps: ['Begin at Pha That Luang in the morning, allowing 60–90 minutes for the main enclosure and plaza.', 'Continue to Patuxay for Lao-style decorative details and a view of the city.', 'Travel south to Wat Si Muang to observe an active place of worship; remain quiet around ceremonies.', 'Finish at Hor Phra Keo, close to Wat Sisaket, if its museum is admitting visitors.'],
+    access: 'Opening times, ticket prices and transport arrangements can change during festivals. Check each entrance before travelling; this route is editorial guidance, not a scheduled tour.',
+    map: 'Open this place in Google Maps', why: 'Why visit', see: 'What to look for', visit: 'Visiting advice',
+    sources: 'Information and verification', sourceText: 'Historical and visitor facts are drawn from the Lao tourism authority’s Vientiane Capital attraction listings, consulted 16 November 2026. Individual map searches identify each attraction rather than the Pha That Luang plaza.', back: 'Return to Pha That Luang',
+    spots: [
+      { name: 'Patuxay (Victory Monument)', area: 'Lane Xang Avenue, Vientiane, Laos', why: 'A twentieth-century national monument built in 1957, drawing on triumphal-arch form with distinctive Lao ornament.', see: 'Look for the Kinnaly mythical-bird motifs and the relationship between the arch and the broad avenue.', visit: 'Combine the plaza with a short architectural walk. Tourism Laos lists 08:00–17:00 for the monument; confirm observation access and fees on arrival.' },
+      { name: 'Wat Si Muang', area: 'Setthathirath Road, Ban Si Muang, Vientiane, Laos', why: 'A well-used Buddhist temple associated with the city pillar and local protective-spirit traditions.', see: 'Observe the offerings and the way Buddhist devotion and older city-pillar traditions coexist.', visit: 'Dress modestly, let worshippers pass and avoid photographing people without permission. Tourism Laos lists 07:00–20:00; verify locally.' },
+      { name: 'Hor Phra Keo Museum', area: 'Setthathirath Road, Vientiane, Laos', why: 'A former royal temple associated with the Emerald Buddha, now known for its Buddhist art collection.', see: 'Compare the historic temple form and sculptural details with the active worship spaces at Wat Si Muang.', visit: 'Pair it with nearby Wat Sisaket. Museum hours and exhibition access may vary; check at the entrance.' },
+    ],
+  },
+  zh: {
+    title: '塔銮周边景点｜万象文化半日游', description: '从万象塔銮出发，探索凯旋门、西孟寺与玉佛寺博物馆：历史、特色、建议路线及独立地图。',
+    eyebrow: '万象旅行指南', heading: '塔銮周边景点', intro: '塔銮适合作为万象文化之旅的起点。以下三处地点分别呈现国家纪念建筑、当地佛教信仰及昔日王室宗教艺术，适合安排为半日或一日行程。',
+    planning: '建议半日路线', steps: ['上午先参观塔銮主塔与广场，预留约 60–90 分钟。', '前往凯旋门，观察老挝装饰纹样和纪念碑与城市大道的空间关系。', '继续前往西孟寺，尊重当地信众的参拜活动。', '如博物馆开放，最后参观玉佛寺博物馆，并可搭配附近的西萨格寺。'],
+    access: '节庆期间可能调整开放时间、票价及交通。请以现场公告为准；本路线属于编辑建议，并非固定团体行程。', map: '在 Google 地图查看地点', why: '历史与特色', see: '观察重点', visit: '游览建议',
+    sources: '资料来源与核实', sourceText: '历史与游客信息参考老挝旅游主管部门万象景点资料，查阅日期为 2026 年 11 月 16 日。每处景点使用独立地图搜索，避免误导至塔銮主广场。', back: '返回塔銮首页',
+    spots: [
+      { name: '凯旋门（Patuxay）', area: 'Lane Xang Avenue, Vientiane, Laos', why: '建于 1957 年的城市纪念碑，借鉴凯旋门造型，同时融入老挝本土装饰。', see: '留意神话鸟女 Kinnaly 图案，以及纪念碑与澜沧大道形成的轴线。', visit: '可沿广场短途步行。旅游部门列出 08:00–17:00，登高及票价请现场核实。' },
+      { name: '西孟寺（Wat Si Muang）', area: 'Setthathirath Road, Ban Si Muang, Vientiane, Laos', why: '与万象城市柱及守护神传统相关的寺庙，至今仍是当地重要参拜地点。', see: '观察传统供品与佛教仪式，也可了解城市柱信仰如何融入当地生活。', visit: '请遮盖肩膝、保持安静，拍摄信众前征得同意。旅游部门列出 07:00–20:00，现场核实。' },
+      { name: '玉佛寺博物馆（Hor Phra Keo）', area: 'Setthathirath Road, Vientiane, Laos', why: '昔日王室寺院，与玉佛历史相关，如今以佛教雕塑与文物展览知名。', see: '比较王室寺院建筑与佛像艺术，可与西孟寺的活态宗教空间对照游览。', visit: '适合与附近西萨格寺串联；展厅开放和门票以现场公告为准。' },
+    ],
+  },
+  lo: {
+    title: 'ສະຖານທີ່ໃກ້ພຣະທາດຫຼວງ | ທ່ຽວວຽງຈັນ', description: 'ສຳຫຼວດປະຕູໄຊ ວັດສີເມືອງ ແລະ ຫໍພຣະແກ້ວ ພ້ອມແຜນທີ່ແຕ່ລະຈຸດ ແລະຄຳແນະນຳ.',
+    eyebrow: 'ຄູ່ມືທ່ຽວວຽງຈັນ', heading: 'ສະຖານທີ່ໃກ້ພຣະທາດຫຼວງ', intro: 'ພຣະທາດຫຼວງເປັນຈຸດເລີ່ມຕົ້ນທີ່ດີສຳລັບການຮຽນຮູ້ປະຫວັດສາດ ສິລະປະ ແລະວິຖີສາສະໜາຂອງນະຄອນຫຼວງ.',
+    planning: 'ເສັ້ນທາງແນະນຳເຄິ່ງມື້', steps: ['ເລີ່ມທີ່ພຣະທາດຫຼວງໃນຕອນເຊົ້າ ໃຊ້ເວລາປະມານ 60–90 ນາທີ.', 'ໄປປະຕູໄຊ ເພື່ອຊົມລວດລາຍສິລະປະລາວ.', 'ຕໍ່ໄປວັດສີເມືອງ ແລະເຄົາລົບຜູ້ມາໄຫວ້ພຣະ.', 'ປິດທ້າຍທີ່ຫໍພຣະແກ້ວ ຖ້າເປີດໃຫ້ເຂົ້າຊົມ.'],
+    access: 'ເວລາເປີດ ຄ່າເຂົ້າ ແລະການເດີນທາງອາດປ່ຽນໃນວັນບຸນ. ກະລຸນາກວດສອບຢູ່ສະຖານທີ່.', map: 'ເບິ່ງໃນ Google Maps', why: 'ປະຫວັດແລະຄວາມສຳຄັນ', see: 'ຈຸດທີ່ຄວນສັງເກດ', visit: 'ຄຳແນະນຳ',
+    sources: 'ແຫຼ່ງຂໍ້ມູນ', sourceText: 'ອ້າງອີງຂໍ້ມູນຈາກພະແນກທ່ອງທ່ຽວລາວ ກວດສອບວັນທີ 16 ພະຈິກ 2026. ແຜນທີ່ແຍກຕາມສະຖານທີ່.', back: 'ກັບໜ້າພຣະທາດຫຼວງ',
+    spots: [
+      { name: 'ປະຕູໄຊ (Patuxay)', area: 'Lane Xang Avenue, Vientiane, Laos', why: 'ອະນຸສາວະລີສ້າງໃນປີ 1957 ທີ່ປະສົມຮູບແບບປະຕູໄຊກັບສິລະປະລາວ.', see: 'ຊົມລວດລາຍກິນນະລີ ແລະທິວທັດຕາມຖະໜົນລ້ານຊ້າງ.', visit: 'ເວລາທີ່ແຫຼ່ງທ່ອງທ່ຽວລະບຸແມ່ນ 08:00–17:00; ກວດສອບຄ່າເຂົ້າຢູ່ໜ້າງານ.' },
+      { name: 'ວັດສີເມືອງ (Wat Si Muang)', area: 'Setthathirath Road, Ban Si Muang, Vientiane, Laos', why: 'ວັດສຳຄັນທີ່ຜູກພັນກັບເສົາຫຼັກເມືອງ ແລະປະເພນີຄວາມເຊື່ອທ້ອງຖິ່ນ.', see: 'ສັງເກດການຖວາຍຂອງໄຫວ້ ແລະການປະຕິບັດທາງສາສະໜາ.', visit: 'ແຕ່ງກາຍສຸພາບ ບໍ່ລົບກວນຜູ້ມາໄຫວ້ພຣະ. ເວລາອ້າງອີງ 07:00–20:00.' },
+      { name: 'ຫໍພຣະແກ້ວ (Hor Phra Keo)', area: 'Setthathirath Road, Vientiane, Laos', why: 'ອະດີດວັດຫຼວງທີ່ຜູກພັນກັບປະຫວັດພຣະແກ້ວມໍລະກົດ ແລະສິລະປະພຸດທະສາສະໜາ.', see: 'ຊົມຮູບແບບອາຄານ ແລະປະຕິມາກຳທາງສາສະໜາ.', visit: 'ສາມາດທ່ຽວຄູ່ກັບວັດສີສະເກດ; ກວດສອບການເປີດຫໍພິພິທະພັນກ່ອນ.' },
+    ],
+  },
+}[lang];
+
+const canonical = `${siteConfig.domain}/${lang}/nearby-attractions/`;
+const alternates = (['en', 'zh', 'lo'] as const).map(l => ({ hreflang: l === 'zh' ? 'zh-Hant' : l, href: `${siteConfig.domain}/${l}/nearby-attractions/` }));
+const mapQueries = ['Patuxay Vientiane Laos', 'Wat Si Muang Vientiane Laos', 'Haw Phra Kaew Vientiane Laos'];
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: copy.title, description: copy.description, inLanguage: lang, url: canonical }];
+---
+<BaseLayout lang={lang} title={copy.title} description={copy.description} messages={messages} canonical={canonical} alternates={alternates} jsonLd={jsonLd}>
+  <Header lang={lang} messages={messages} />
+  <main class="bg-teak text-ivory min-h-screen">
+    <article class="max-w-5xl mx-auto px-5 pt-28 pb-16">
+      <nav aria-label="Breadcrumb" class="text-sm text-ivory/65 mb-8"><a href={`/${lang}/`} class="hover:text-goldBright">{copy.back}</a> / {copy.heading}</nav>
+      <p class="text-gold uppercase tracking-widest text-sm mb-3">{copy.eyebrow}</p>
+      <h1 class="font-display text-3xl md:text-5xl text-goldBright mb-6">{copy.heading}</h1>
+      <p class="text-lg leading-relaxed text-ivory/85 max-w-3xl mb-12">{copy.intro}</p>
+      <section class="rounded-xl bg-teakDeep/70 border border-gold/20 p-6 md:p-8 mb-12">
+        <h2 class="font-display text-2xl text-gold mb-5">{copy.planning}</h2>
+        <ol class="list-decimal pl-6 space-y-3 text-ivory/85">{copy.steps.map(step => <li>{step}</li>)}</ol>
+        <p class="mt-5 text-sm text-ivory/70">{copy.access}</p>
+      </section>
+      <div class="space-y-8">
+        {copy.spots.map((spot, index) => (
+          <section class="rounded-xl bg-teakDeep/50 border border-gold/15 p-6 md:p-8">
+            <h2 class="font-display text-2xl text-goldBright mb-2">{index + 1}. {spot.name}</h2>
+            <p class="text-ivory/60 text-sm mb-5">{spot.area}</p>
+            <h3 class="text-gold font-semibold mb-1">{copy.why}</h3><p class="text-ivory/85 mb-4">{spot.why}</p>
+            <h3 class="text-gold font-semibold mb-1">{copy.see}</h3><p class="text-ivory/85 mb-4">{spot.see}</p>
+            <h3 class="text-gold font-semibold mb-1">{copy.visit}</h3><p class="text-ivory/85 mb-5">{spot.visit}</p>
+            <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQueries[index])}`} target="_blank" rel="noopener noreferrer" class="inline-flex bg-gold text-teak font-semibold rounded-full px-5 py-2 hover:bg-goldBright">{copy.map} ↗</a>
+          </section>
+        ))}
+      </div>
+      <section class="mt-12 border-t border-gold/20 pt-8">
+        <h2 class="font-display text-2xl text-gold mb-3">{copy.sources}</h2>
+        <p class="text-ivory/80 mb-3">{copy.sourceText}</p>
+        <a href="https://www.tourismlaos.org/central-provinces/vientiane-capital/" target="_blank" rel="noopener noreferrer" class="text-goldBright underline">Tourism Laos — Vientiane Capital ↗</a>
+      </section>
+      <a href={`/${lang}/`} class="inline-block mt-10 text-goldBright hover:underline">← {copy.back}</a>
+    </article>
+  </main>
+  <Footer lang={lang} messages={messages} />
+</BaseLayout>

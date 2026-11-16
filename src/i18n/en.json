@@ -576,7 +576,7 @@
     },
     "hours": {
       "tag": "🕒 Best Times",
-      "time": "08:00 – 17:00 (Tuesday to Sunday)",
+      "time": "08:00–12:00, 13:00–16:00 (Tuesday–Sunday; verify on-site)",
       "items": [
         {
           "label": "Opens",
@@ -592,7 +592,7 @@
         },
         {
           "label": "Closes",
-          "value": "17:00"
+          "value": "16:00"
         }
       ]
     },
@@ -793,7 +793,7 @@
     "faqs": [
       {
         "q": "What are the opening hours of Pha That Luang?",
-        "a": "The inner cloister is usually open from 08:00–17:00 (Tuesday to Sunday), and may close briefly at noon. The outer plaza is open all day."
+        "a": "Tourism Laos lists the main stupa opening hours as 08:00–12:00 and 13:00–16:00, Tuesday to Sunday (closed Monday). Outer plaza access differs; verify locally before travel."
       },
       {
         "q": "Do I need a ticket?",
