@@ -1,0 +1,27 @@
+---
+import { nearbyPlaces, type NearbyLang } from '../data/nearby';
+interface Props { lang: NearbyLang }
+const { lang } = Astro.props;
+const ui = {
+  en: { label: 'Explore Vientiane', title: 'Nearby attractions', intro: 'Continue beyond the golden stupa to a national monument, an active temple and a historic royal museum.', cta: 'Read attraction guide', all: 'Plan a half-day route' },
+  zh: { label: '探索万象', title: '塔銮周边景点', intro: '从金色塔銮继续探索城市纪念建筑、当地参拜寺院与昔日王室博物馆。', cta: '查看景点完整攻略', all: '规划半日游路线' },
+  lo: { label: 'ທ່ຽວວຽງຈັນ', title: 'ສະຖານທີ່ໃກ້ພຣະທາດຫຼວງ', intro: 'ທ່ຽວອະນຸສາວະລີ ວັດ ແລະຫໍພິພິທະພັນຫຼັງຈາກຊົມພຣະທາດຫຼວງ.', cta: 'ອ່ານຄູ່ມືສະຖານທີ່', all: 'ເບິ່ງເສັ້ນທາງເຄິ່ງມື້' },
+}[lang];
+const photos = ['patuxay-2.jpg', 'wat-si-muang-2.jpg', 'hor-phra-keo-1.jpg'];
+---
+<section id="nearby" class="bg-teak py-16">
+  <div class="max-w-7xl mx-auto px-5">
+    <p class="text-gold uppercase tracking-widest text-sm mb-2">{ui.label}</p>
+    <h2 class="font-display text-3xl md:text-4xl text-goldBright mb-4">{ui.title}</h2>
+    <p class="text-ivory/80 max-w-3xl mb-8">{ui.intro}</p>
+    <div class="grid md:grid-cols-3 gap-5">
+      {nearbyPlaces.map((place, index) => (
+        <a href={`/${lang}/attractions/${place.slug}/`} class="group overflow-hidden bg-teakDeep rounded-xl border border-gold/20 hover:border-gold/60">
+          <img src={`/nearby/${photos[index]}`} alt={place.detail[lang].title} loading="lazy" decoding="async" class="w-full h-48 object-cover group-hover:scale-[1.02] transition-transform" />
+          <div class="p-5"><h3 class="font-display text-xl text-goldBright mb-2">{place.detail[lang].title}</h3><p class="text-sm text-ivory/70 leading-relaxed mb-4">{place.detail[lang].intro}</p><span class="text-gold font-medium text-sm">{ui.cta} →</span></div>
+        </a>
+      ))}
+    </div>
+    <a href={`/${lang}/nearby-attractions/`} class="mt-7 inline-flex px-6 py-3 rounded-full border border-gold/60 text-goldBright hover:bg-gold/10">{ui.all} →</a>
+  </div>
+</section>
