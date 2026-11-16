@@ -43,6 +43,6 @@ const arch = messages.architecture;
 <!-- Alpine.js is needed for x-data -->
 <script>
   import Alpine from 'alpinejs';
-  window.Alpine = Alpine;
+  (window as unknown as { Alpine: typeof Alpine }).Alpine = Alpine;
   Alpine.start();
 </script>

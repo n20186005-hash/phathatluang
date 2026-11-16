@@ -54,7 +54,7 @@ const defaultJsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: faqs.map((f) => ({
+    mainEntity: faqs.map((f: any) => ({
       '@type': 'Question',
       name: f.q,
       acceptedAnswer: { '@type': 'Answer', text: f.a },
@@ -80,7 +80,7 @@ const jsonLd = jsonLdOverride ?? defaultJsonLd;
     <meta property="og:image" content={`${siteConfig.domain}/gallery/${siteConfig.galleryPrefix}1.jpg`} />
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary_large_image" />
-    {alternates && alternates.map((a) => (
+    {alternates && alternates.map((a: any) => (
       <link rel="alternate" hreflang={a.hreflang} href={a.href} />
     ))}
 
@@ -89,7 +89,7 @@ const jsonLd = jsonLdOverride ?? defaultJsonLd;
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
-    <script>
+    <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());

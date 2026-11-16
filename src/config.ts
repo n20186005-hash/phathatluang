@@ -1,6 +1,6 @@
 // 全局站点配置（Pha That Luang Vientiane / 塔銮寺）
 // 站点域名单一来源：Canonical / sitemap / JSON-LD / OG 全部引用 self.DOMAIN，避免硬编码错误地址
-const DOMAIN = process.env.CURRENT_SITE_DOMAIN ? `https://${process.env.CURRENT_SITE_DOMAIN}` : 'https://phathatluang.com';
+const DOMAIN = import.meta.env.CURRENT_SITE_DOMAIN ? `https://${import.meta.env.CURRENT_SITE_DOMAIN}` : 'https://phathatluang.com';
 
 export const siteConfig = {
   // 景点名称（多语言）
