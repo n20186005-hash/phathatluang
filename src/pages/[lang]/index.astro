@@ -39,7 +39,7 @@ const { lang, messages } = await getI18n(Astro.url);
     <NearbyExplorer lang={lang} />
     <Gallery messages={messages} />
     <Reviews messages={messages} />
-    <TopicLinks messages={messages} />
+    <TopicLinks lang={lang} messages={messages} />
     <MapSection lang={lang} messages={messages} />
   </main>
   <Footer lang={lang} messages={messages} />

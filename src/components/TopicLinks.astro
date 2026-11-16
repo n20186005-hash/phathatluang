@@ -1,8 +1,9 @@
 ---
 interface Props {
   messages: Record<string, any>;
+  lang: 'en' | 'zh' | 'lo';
 }
-const { messages } = Astro.props;
+const { messages, lang } = Astro.props;
 const t = messages.topicLinks;
 ---
 
@@ -27,11 +28,11 @@ const t = messages.topicLinks;
         </a>
       ))}
     </div>
-    <a href={`/${Astro.currentLocale || 'en'}/nearby-attractions/`} class="mt-6 inline-flex text-goldBright hover:underline font-medium">
-      {Astro.currentLocale === 'zh' ? '探索塔銮周边景点 →' : Astro.currentLocale === 'lo' ? 'ສຳຫຼວດສະຖານທີ່ໃກ້ຄຽງ →' : 'Explore nearby Vientiane attractions →'}
+    <a href={`/${lang}/nearby-attractions/`} class="mt-6 inline-flex text-goldBright hover:underline font-medium">
+      {lang === 'zh' ? '探索塔銮周边景点 →' : lang === 'lo' ? 'ສຳຫຼວດສະຖານທີ່ໃກ້ຄຽງ →' : 'Explore nearby Vientiane attractions →'}
     </a>
-    <a href={`/${Astro.currentLocale || 'en'}/sources/`} class="mt-6 ml-6 inline-flex text-goldBright hover:underline font-medium">
-      {Astro.currentLocale === 'zh' ? '资料来源与更正 →' : Astro.currentLocale === 'lo' ? 'ແຫຼ່ງຂໍ້ມູນ ແລະການແກ້ໄຂ →' : 'Sources and corrections →'}
+    <a href={`/${lang}/sources/`} class="mt-6 ml-6 inline-flex text-goldBright hover:underline font-medium">
+      {lang === 'zh' ? '资料来源与更正 →' : lang === 'lo' ? 'ແຫຼ່ງຂໍ້ມູນ ແລະການແກ້ໄຂ →' : 'Sources and corrections →'}
     </a>
   </div>
 </section>
