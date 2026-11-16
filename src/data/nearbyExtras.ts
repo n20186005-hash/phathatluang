@@ -1,5 +1,6 @@
 import type { NearbyLang } from './nearby';
 import { additionalExtras } from './nearbyExpansion';
+import { moreNearbyExtras } from './nearbyExpansion2';
 
 type Extra = { management: string; visit: string[]; transport: string[]; photo: string[]; stay: string; gallery: { file: string; source: string; alt: string }[] };
 export const nearbyExtras: Record<string, Record<NearbyLang, Extra>> = {
@@ -30,3 +31,4 @@ nearbyExtras['that-dam-black-stupa'] = {
   lo: { management: 'ທາດດຳເປັນມໍລະດົກກາງແຈ້ງຂອງວຽງຈັນ. ຂໍ້ມູນທ່ອງທ່ຽວກ່າວເຖິງປະຫວັດແລະຕຳນານ, ແຕ່ຄວນກວດສອບໜ່ວຍງານດູແລປັດຈຸບັນຈາກປະກາດທາງການ.', visit: ['ເຜື່ອເວລາ 15–30 ນາທີເພື່ອຊົມພາຍນອກ.', 'ຢ່າເຂົ້າໃນວົງວຽນທີ່ມີລົດວິ່ງ.'], transport: ['ເດີນທາງຈາກຕະຫຼາດເຊົ້າ ຫຼືກາງເມືອງຕາມທາງທີ່ປອດໄພ.', 'ຈາກພຣະທາດຫຼວງ ໃຊ້ລົດເຂົ້າກາງເມືອງ.'], photo: ['ຖ່າຍຮູບທາດຈາກຂ້າງຖະໜົນ.', 'ສັງເກດລາຍອິດແລະພືດພັນ.', 'ຢ່າເຂົ້າກາງວົງວຽນເພື່ອຖ່າຍຮູບ.'], stay: 'ທີ່ພັກກາງວຽງຈັນສະດວກໃນການທ່ຽວທາດດຳແລະຕະຫຼາດເຊົ້າ.', gallery: [{ file: 'that-dam-1.jpg', source: 'Vientiane_-_That_Dam_-_0001.jpg', alt: 'ທາດດຳ ວຽງຈັນ' }, { file: 'that-dam-2.jpg', source: 'That_Dam_Stupa.jpg', alt: 'ອິດຂອງທາດດຳ' }] },
 };
 Object.assign(nearbyExtras, additionalExtras);
+Object.assign(nearbyExtras, moreNearbyExtras);
