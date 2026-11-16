@@ -58,22 +58,85 @@
   <url>
     <loc>https://phathatluang.com/en/nearby-attractions/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/nearby-attractions/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://phathatluang.com/zh/nearby-attractions/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/nearby-attractions/" />
     <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/nearby-attractions/" />
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://phathatluang.com/zh/nearby-attractions/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/nearby-attractions/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://phathatluang.com/zh/nearby-attractions/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/nearby-attractions/" />
     <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/nearby-attractions/" />
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://phathatluang.com/lo/nearby-attractions/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/nearby-attractions/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://phathatluang.com/zh/nearby-attractions/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/nearby-attractions/" />
     <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/nearby-attractions/" />
     <changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/patuxay-victory-monument/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/patuxay-victory-monument/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/patuxay-victory-monument/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/patuxay-victory-monument/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/patuxay-victory-monument/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/patuxay-victory-monument/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/patuxay-victory-monument/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/patuxay-victory-monument/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/patuxay-victory-monument/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/patuxay-victory-monument/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/patuxay-victory-monument/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/patuxay-victory-monument/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/wat-si-muang/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-si-muang/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-si-muang/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-si-muang/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/wat-si-muang/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-si-muang/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-si-muang/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-si-muang/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/wat-si-muang/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-si-muang/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-si-muang/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-si-muang/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/hor-phra-keo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/hor-phra-keo/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/hor-phra-keo/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/hor-phra-keo/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/hor-phra-keo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/hor-phra-keo/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/hor-phra-keo/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/hor-phra-keo/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/hor-phra-keo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/hor-phra-keo/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/hor-phra-keo/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/hor-phra-keo/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
   </url>
 </urlset>

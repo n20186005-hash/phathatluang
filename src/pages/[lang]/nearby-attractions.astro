@@ -6,6 +6,7 @@ import en from '../../i18n/en.json';
 import zh from '../../i18n/zh.json';
 import lo from '../../i18n/lo.json';
 import { siteConfig } from '../../config';
+import { nearbyPlaces } from '../../data/nearby';
 
 export function getStaticPaths() {
   return ['en', 'zh', 'lo'].map(lang => ({ params: { lang } }));
@@ -56,7 +57,7 @@ const copy = {
 }[lang];
 
 const canonical = `${siteConfig.domain}/${lang}/nearby-attractions/`;
-const alternates = (['en', 'zh', 'lo'] as const).map(l => ({ hreflang: l === 'zh' ? 'zh-Hant' : l, href: `${siteConfig.domain}/${l}/nearby-attractions/` }));
+const alternates = (['en', 'zh', 'lo'] as const).map(l => ({ hreflang: l === 'zh' ? 'zh-CN' : l, href: `${siteConfig.domain}/${l}/nearby-attractions/` }));
 const mapQueries = ['Patuxay Vientiane Laos', 'Wat Si Muang Vientiane Laos', 'Haw Phra Kaew Vientiane Laos'];
 const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: copy.title, description: copy.description, inLanguage: lang, url: canonical }];
 ---
@@ -81,6 +82,9 @@ const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: co
             <h3 class="text-gold font-semibold mb-1">{copy.why}</h3><p class="text-ivory/85 mb-4">{spot.why}</p>
             <h3 class="text-gold font-semibold mb-1">{copy.see}</h3><p class="text-ivory/85 mb-4">{spot.see}</p>
             <h3 class="text-gold font-semibold mb-1">{copy.visit}</h3><p class="text-ivory/85 mb-5">{spot.visit}</p>
+            <a href={`/${lang}/attractions/${nearbyPlaces[index].slug}/`} class="inline-flex mr-3 mb-3 border border-gold/50 text-goldBright font-semibold rounded-full px-5 py-2 hover:bg-gold/10">
+              {lang === 'zh' ? '阅读景点完整指南' : lang === 'lo' ? 'ອ່ານຄູ່ມືສະຖານທີ່' : 'Read full attraction guide'} →
+            </a>
             <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQueries[index])}`} target="_blank" rel="noopener noreferrer" class="inline-flex bg-gold text-teak font-semibold rounded-full px-5 py-2 hover:bg-goldBright">{copy.map} ↗</a>
           </section>
         ))}
