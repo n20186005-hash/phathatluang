@@ -192,4 +192,109 @@
   <url><loc>https://phathatluang.com/en/sources/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://phathatluang.com/zh/sources/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://phathatluang.com/lo/sources/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/wat-ong-teu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-ong-teu/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-ong-teu/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-ong-teu/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/wat-ong-teu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-ong-teu/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-ong-teu/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-ong-teu/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/wat-ong-teu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-ong-teu/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-ong-teu/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-ong-teu/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/wat-inpeng/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-inpeng/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-inpeng/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-inpeng/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/wat-inpeng/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-inpeng/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-inpeng/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-inpeng/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/wat-inpeng/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/wat-inpeng/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/wat-inpeng/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/wat-inpeng/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/chao-anouvong-park/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/chao-anouvong-park/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/chao-anouvong-park/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/chao-anouvong-park/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/chao-anouvong-park/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/chao-anouvong-park/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/chao-anouvong-park/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/chao-anouvong-park/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/chao-anouvong-park/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/chao-anouvong-park/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/chao-anouvong-park/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/chao-anouvong-park/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/talat-sao-morning-market/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/talat-sao-morning-market/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/talat-sao-morning-market/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/talat-sao-morning-market/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/talat-sao-morning-market/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/talat-sao-morning-market/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/talat-sao-morning-market/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/talat-sao-morning-market/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/talat-sao-morning-market/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/talat-sao-morning-market/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/talat-sao-morning-market/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/talat-sao-morning-market/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/attractions/buddha-park-xieng-khuan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/buddha-park-xieng-khuan/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/buddha-park-xieng-khuan/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/buddha-park-xieng-khuan/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/attractions/buddha-park-xieng-khuan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/buddha-park-xieng-khuan/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/buddha-park-xieng-khuan/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/buddha-park-xieng-khuan/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phathatluang.com/lo/attractions/buddha-park-xieng-khuan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/attractions/buddha-park-xieng-khuan/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/attractions/buddha-park-xieng-khuan/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/buddha-park-xieng-khuan/" />
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
 </urlset>

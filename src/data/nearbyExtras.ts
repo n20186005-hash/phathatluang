@@ -1,4 +1,5 @@
 import type { NearbyLang } from './nearby';
+import { additionalExtras } from './nearbyExpansion';
 
 type Extra = { management: string; visit: string[]; transport: string[]; photo: string[]; stay: string; gallery: { file: string; source: string; alt: string }[] };
 export const nearbyExtras: Record<string, Record<NearbyLang, Extra>> = {
@@ -28,3 +29,4 @@ nearbyExtras['that-dam-black-stupa'] = {
   zh: { management: '黑塔是万象露天公共历史地标，而非设有固定展厅的博物馆。老挝旅游主管部门介绍其历史传说与所在位置；日常维护主体如无最新官方公告，不宜自行指定。', visit: ['建议预留约 15–30 分钟欣赏外观。', '佛塔位于交通环岛，必须在安全的人行区域停留。'], transport: ['从早市或万象市中心沿安全步行路线抵达黑塔附近。', '从塔銮可乘当地交通先到市中心，再短暂停留。'], photo: ['从街边广角取景表现佛塔整体。', '在行人区域拍摄砖体与植物细节。', '不要进入车道、攀爬或移动供品。'], stay: '市中心住宿方便串联黑塔、早市以及周围历史寺院。', gallery: [{ file: 'that-dam-1.jpg', source: 'Vientiane_-_That_Dam_-_0001.jpg', alt: '万象黑塔环岛实景' }, { file: 'that-dam-2.jpg', source: 'That_Dam_Stupa.jpg', alt: '黑塔风化砖体' }] },
   lo: { management: 'ທາດດຳເປັນມໍລະດົກກາງແຈ້ງຂອງວຽງຈັນ. ຂໍ້ມູນທ່ອງທ່ຽວກ່າວເຖິງປະຫວັດແລະຕຳນານ, ແຕ່ຄວນກວດສອບໜ່ວຍງານດູແລປັດຈຸບັນຈາກປະກາດທາງການ.', visit: ['ເຜື່ອເວລາ 15–30 ນາທີເພື່ອຊົມພາຍນອກ.', 'ຢ່າເຂົ້າໃນວົງວຽນທີ່ມີລົດວິ່ງ.'], transport: ['ເດີນທາງຈາກຕະຫຼາດເຊົ້າ ຫຼືກາງເມືອງຕາມທາງທີ່ປອດໄພ.', 'ຈາກພຣະທາດຫຼວງ ໃຊ້ລົດເຂົ້າກາງເມືອງ.'], photo: ['ຖ່າຍຮູບທາດຈາກຂ້າງຖະໜົນ.', 'ສັງເກດລາຍອິດແລະພືດພັນ.', 'ຢ່າເຂົ້າກາງວົງວຽນເພື່ອຖ່າຍຮູບ.'], stay: 'ທີ່ພັກກາງວຽງຈັນສະດວກໃນການທ່ຽວທາດດຳແລະຕະຫຼາດເຊົ້າ.', gallery: [{ file: 'that-dam-1.jpg', source: 'Vientiane_-_That_Dam_-_0001.jpg', alt: 'ທາດດຳ ວຽງຈັນ' }, { file: 'that-dam-2.jpg', source: 'That_Dam_Stupa.jpg', alt: 'ອິດຂອງທາດດຳ' }] },
 };
+Object.assign(nearbyExtras, additionalExtras);

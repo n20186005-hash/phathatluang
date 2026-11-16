@@ -1,3 +1,4 @@
+import { additionalPlaces } from './nearbyExpansion';
 export type NearbyLang = 'en' | 'zh' | 'lo';
 type Detail = { title: string; tagline: string; intro: string; about: string; history: string; architecture: string; highlights: string[]; route: string[]; etiquette: string; faq: { q: string; a: string }[] };
 export type NearbyPlace = { slug: string; name: string; address: string; mapQuery: string; source: string; officialHours?: string; admissionLak?: number; detail: Record<NearbyLang, Detail> };
@@ -80,3 +81,4 @@ export const nearbyPlaces: NearbyPlace[] = [
     },
   },
 ];
+nearbyPlaces.push(...additionalPlaces);
