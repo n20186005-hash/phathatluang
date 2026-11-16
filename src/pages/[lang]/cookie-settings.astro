@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Footer from '../../components/Footer.astro';
 import lo from '../../i18n/lo.json';
 import en from '../../i18n/en.json';
 import zh from '../../i18n/zh.json';
@@ -13,6 +14,11 @@ const { lang } = Astro.params;
 const m = { lo, en, zh }[lang];
 const legal = m.legal.cookies;
 const meta = { title: `${legal.title} — ${m.footer.brand.name}`, description: legal.title };
+const notice = {
+  en: 'Google Analytics currently loads on site visits. This page explains the technologies in use; it is not a consent switch. You can block or delete cookies in your browser’s privacy settings. For help contact laupetter72@gmail.com.',
+  zh: '本站目前会在访问时加载 Google Analytics。本页说明实际使用的技术，并非可直接控制分析脚本的授权开关。您可以在浏览器隐私设置中屏蔽或清除 Cookie；如需协助请联系 laupetter72@gmail.com。',
+  lo: 'ເວັບໄຊນີ້ໂຫຼດ Google Analytics ເມື່ອເຂົ້າຊົມ. ໜ້ານີ້ອະທິບາຍເທັກໂນໂລຊີທີ່ໃຊ້ ບໍ່ແມ່ນປຸ່ມຍິນຍອມ. ທ່ານສາມາດລຶບ ຫຼືປິດກັ້ນຄຸກກີ້ໃນບຣາວເຊີ. ຕິດຕໍ່ laupetter72@gmail.com.',
+};
 ---
 <BaseLayout lang={lang} title={meta.title} description={meta.description} messages={m}>
   <main class="mx-auto max-w-3xl px-4 py-24">
@@ -21,17 +27,11 @@ const meta = { title: `${legal.title} — ${m.footer.brand.name}`, description: 
     <p class="mt-2 text-sm text-stone-500">{legal.updated}</p>
     <p class="mt-4 text-stone-700 leading-relaxed">{legal.intro}</p>
     <div class="mt-6 space-y-4">
-      {legal.categories.map((c) => (
-        <section class="rounded-xl border border-stone-200 p-5">
-          <div class="flex items-center justify-between">
-            <h2 class="text-lg font-semibold text-stone-800">{c.h}</h2>
-            <span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-medium text-amber-700">{c.status}</span>
-          </div>
-          <p class="mt-2 text-stone-700">{c.p}</p>
-          <p class="mt-2 text-sm text-stone-500">{c.sub} · {c.subStatus}</p>
-        </section>
-      ))}
+      <section class="rounded-xl border border-stone-200 p-5"><h2 class="text-lg font-semibold text-stone-800">{legal.necessary.label}</h2><p class="mt-2 text-stone-700">{legal.necessary.desc}</p></section>
+      <section class="rounded-xl border border-stone-200 p-5"><h2 class="text-lg font-semibold text-stone-800">Google Analytics (GA4)</h2><p class="mt-2 text-stone-700">{lang === 'zh' ? '用于统计访问量与页面使用情况，可能在浏览器中写入或读取识别信息。' : lang === 'lo' ? 'ໃຊ້ວິເຄາະການເຂົ້າຊົມແລະອາດໃຊ້ຄຸກກີ້ໃນບຣາວເຊີ.' : 'Measures visits and page usage and may write or read identifiers in your browser.'}</p></section>
+      <section class="rounded-xl border border-stone-200 p-5"><h2 class="text-lg font-semibold text-stone-800">Google Fonts / Google Maps</h2><p class="mt-2 text-stone-700">{lang === 'zh' ? '页面字体加载可能向 Google 发送技术请求；地图仅在点击外部链接后打开。' : lang === 'lo' ? 'Google Fonts ອາດຮັບຂໍ້ມູນຄຳຂໍທາງເທັກນິກ; ແຜນທີ່ເປີດເມື່ອກົດລິ້ງ.' : 'Font loading may send technical requests to Google. Maps open after you select an external link.'}</p></section>
     </div>
-    <p class="mt-6 text-sm text-stone-500">{legal.consent}</p>
+    <p class="mt-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-stone-700">{notice[lang]}</p>
   </main>
+  <Footer lang={lang} messages={m} />
 </BaseLayout>

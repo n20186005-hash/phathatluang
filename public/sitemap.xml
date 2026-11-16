@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://phathatluang.com/lo/</loc>
     <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/" />
@@ -181,4 +181,15 @@
     <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/that-dam-black-stupa/" />
     <changefreq>monthly</changefreq><priority>0.7</priority>
   </url>
+  <url><loc>https://phathatluang.com/zh/visiting-guide/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://phathatluang.com/lo/visiting-guide/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://phathatluang.com/zh/entrance-fee-opening-hours/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://phathatluang.com/lo/entrance-fee-opening-hours/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://phathatluang.com/zh/that-luang-festival/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://phathatluang.com/lo/that-luang-festival/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://phathatluang.com/zh/history-architecture/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://phathatluang.com/lo/history-architecture/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://phathatluang.com/en/sources/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://phathatluang.com/zh/sources/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://phathatluang.com/lo/sources/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>

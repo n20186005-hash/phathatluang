@@ -375,7 +375,7 @@
     "factText": "Ratings, opening hours, ticket prices and coordinates are compiled from public sources and verified in October 2026, but may change — please verify on-site before your trip.",
     "correctionTitle": "Found a mistake?",
     "correctionText": "We are a small non-profit team. If there is any incorrect or outdated information, please let us know and we will fix it.",
-    "correctionMailto": "mailto:n20186005@gmail.com",
+    "correctionMailto": "mailto:laupetter72@gmail.com",
     "correctionCta": "Email us",
     "copyright": "Pha That Luang Guide · Non-profit visitor resource"
   },
@@ -474,7 +474,7 @@
   "legal": {
     "privacy": {
       "title": "Privacy Policy",
-      "updated": "Last updated: July 2026",
+      "updated": "Last updated: November 2026",
       "sections": [
         {
           "title": "1. Who we are",
@@ -482,21 +482,21 @@
         },
         {
           "title": "2. What we collect",
-          "text": "We may use privacy-respecting analytics to understand general traffic. We do not collect names, emails, or payment information."
+          "text": "We use Google Analytics to understand overall traffic. We do not request names or payment details through the site; if you email us, we receive your email address and message."
         },
         {
           "title": "3. Cookies",
-          "text": "We use a minimal cookie banner so you can choose what is stored. You can change this anytime via Cookie Settings."
+          "text": "Google Analytics may use cookies and similar technologies. Please use your browser privacy settings to control or clear them."
         },
         {
           "title": "4. Contact",
-          "text": "For privacy-related questions, please email n20186005@gmail.com."
+          "text": "For privacy-related questions, please email laupetter72@gmail.com."
         }
       ]
     },
     "terms": {
       "title": "Terms of Service",
-      "updated": "Last updated: July 2026",
+      "updated": "Last updated: November 2026",
       "sections": [
         {
           "title": "1. Using this guide",
@@ -514,7 +514,7 @@
     },
     "cookies": {
       "title": "Cookie Settings",
-      "updated": "Last updated: July 2026",
+      "updated": "Last updated: November 2026",
       "intro": "Manage the cookies stored by this non-profit guide. You can change this anytime.",
       "necessary": {
         "label": "Strictly Necessary",

@@ -331,30 +331,30 @@
   "topicLinks": {
     "label": "深度指南",
     "heading": "英文深度专题",
-    "intro": "关于塔銮寺门票、开放时间、节庆与历史的专题页面（英文）。",
+    "intro": "关于塔銮寺门票、开放时间、节庆与历史的专题页面。",
     "items": [
       {
         "title": "游览指南",
         "desc": "园区动线、建议时长、着装与设施。",
-        "href": "/en/visiting-guide/",
+        "href": "/zh/visiting-guide/",
         "cta": "阅读指南"
       },
       {
         "title": "门票与开放时间",
         "desc": "内回廊门票、免费区域与开放时段（2026年10月核实）。",
-        "href": "/en/entrance-fee-opening-hours/",
+        "href": "/zh/entrance-fee-opening-hours/",
         "cta": "查看详情"
       },
       {
         "title": "塔銮节",
         "desc": "节庆时间、仪式与参观建议。",
-        "href": "/en/that-luang-festival/",
+        "href": "/zh/that-luang-festival/",
         "cta": "了解节庆"
       },
       {
         "title": "历史与建筑",
         "desc": "从传说到塞塔提拉王重建的结构解读。",
-        "href": "/en/history-architecture/",
+        "href": "/zh/history-architecture/",
         "cta": "阅读历史"
       }
     ]
@@ -375,7 +375,7 @@
     "factText": "评分、开放时间、门票价格与坐标整理自公开来源，已于 2026 年 10 月核实，但可能变动——出行前请在现场核实。",
     "correctionTitle": "发现错误？",
     "correctionText": "我们是一个小型非营利团队。若有任何错误或过时信息，请告知，我们会修正。",
-    "correctionMailto": "mailto:n20186005@gmail.com",
+    "correctionMailto": "mailto:laupetter72@gmail.com",
     "correctionCta": "给我们发邮件",
     "copyright": "塔銮寺指南 · 非营利游览资源"
   },
@@ -442,20 +442,20 @@
         "href": "#map"
       },
       {
-        "label": "游览指南（英文）",
-        "href": "/en/visiting-guide/"
+        "label": "游览指南",
+        "href": "/zh/visiting-guide/"
       },
       {
-        "label": "门票与时间（英文）",
-        "href": "/en/entrance-fee-opening-hours/"
+        "label": "门票与时间",
+        "href": "/zh/entrance-fee-opening-hours/"
       },
       {
-        "label": "塔銮节（英文）",
-        "href": "/en/that-luang-festival/"
+        "label": "塔銮节",
+        "href": "/zh/that-luang-festival/"
       },
       {
-        "label": "历史建筑（英文）",
-        "href": "/en/history-architecture/"
+        "label": "历史建筑",
+        "href": "/zh/history-architecture/"
       }
     ],
     "noteTitle": "须知",
@@ -474,7 +474,7 @@
   "legal": {
     "privacy": {
       "title": "隐私政策",
-      "updated": "最后更新：2026 年 7 月",
+      "updated": "最后更新：2026 年 11 月",
       "sections": [
         {
           "title": "1. 我们是谁",
@@ -482,21 +482,21 @@
         },
         {
           "title": "2. 我们收集什么",
-          "text": "我们可能使用注重隐私的分析来了解总体流量。我们不收集姓名、邮箱或支付信息。"
+          "text": "我们使用 Google Analytics 了解总体访问情况。网站不主动索取姓名或付款资料；若您发送邮件，我们会收到您的邮箱及邮件内容。"
         },
         {
           "title": "3. Cookie",
-          "text": "我们使用极简的 Cookie 横幅，让你可以选择存储内容。你可随时通过 Cookie 设置更改。"
+          "text": "Google Analytics 可能使用 Cookie 或类似技术。您可通过浏览器隐私设置管理或清除这些数据。"
         },
         {
           "title": "4. 联系",
-          "text": "隐私相关问题请发邮件至 n20186005@gmail.com。"
+          "text": "隐私相关问题请发邮件至 laupetter72@gmail.com。"
         }
       ]
     },
     "terms": {
       "title": "服务条款",
-      "updated": "最后更新：2026 年 7 月",
+      "updated": "最后更新：2026 年 11 月",
       "sections": [
         {
           "title": "1. 使用本指南",
@@ -514,7 +514,7 @@
     },
     "cookies": {
       "title": "Cookie 设置",
-      "updated": "最后更新：2026 年 7 月",
+      "updated": "最后更新：2026 年 11 月",
       "intro": "管理这份非营利指南存储的 Cookie。你可随时更改。",
       "necessary": {
         "label": "绝对必要",

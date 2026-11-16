@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Footer from '../../components/Footer.astro';
 import lo from '../../i18n/lo.json';
 import en from '../../i18n/en.json';
 import zh from '../../i18n/zh.json';
@@ -13,6 +14,11 @@ const { lang } = Astro.params;
 const m = { lo, en, zh }[lang];
 const legal = m.legal.terms;
 const meta = { title: `${legal.title} — ${m.footer.brand.name}`, description: legal.title };
+const extra = {
+  en: [ ['Independent guide', 'We do not operate Pha That Luang, sell admission, or represent its management. All travel decisions remain your responsibility.'], ['Use of information', 'Text, routes and illustrations are provided for general information. Permission from this site does not replace local rules, entry tickets or directions from staff.'], ['External links and photographs', 'Links to Google Maps, public tourism sources and third-party websites are provided for convenience. Their content and availability are outside our control. Photographs remain attributable to their respective creators.'], ['Updates and contact', 'Opening schedules, festivals, transportation and fees may change. Check current notices and contact laupetter72@gmail.com to report errors or request clarification.'] ],
+  zh: [ ['独立旅游信息项目', '本站不经营塔銮景点，不销售门票，也不代表景点管理单位。行程安排与现场行为由访客自行负责。'], ['信息使用范围', '本站文字、路线和配图用于一般旅游参考，不代替现场规章、门票或工作人员指示。'], ['外部链接与图片', 'Google Maps、旅游资料和其他第三方链接仅为方便核实；其内容与可用性不受本站控制。图片产权归各原摄影者所有。'], ['更新与联系', '开放时间、节庆、交通及票价可能调整，请以现场公告为准。发现错误或需要说明，请联系 laupetter72@gmail.com。'] ],
+  lo: [ ['ຄູ່ມືອິດສະຫຼະ', 'ເວັບໄຊນີ້ບໍ່ໄດ້ບໍລິຫານພຣະທາດຫຼວງ ບໍ່ຂາຍປີ້ ແລະບໍ່ໄດ້ຕາງໜ້າຜູ້ດູແລ.'], ['ການນຳໃຊ້ຂໍ້ມູນ', 'ເນື້ອຫາ ແລະເສັ້ນທາງໃຊ້ເພື່ອຂໍ້ມູນທ່ອງທ່ຽວທົ່ວໄປ; ຕ້ອງເຄົາລົບກົດລະບຽບໜ້າງານ.'], ['ລິ້ງພາຍນອກ ແລະຮູບພາບ', 'Google Maps ແລະແຫຼ່ງທ່ອງທ່ຽວມີການຈັດການຂອງຕົນເອງ. ລິຂະສິດຮູບພາບເປັນຂອງຜູ້ຖ່າຍ.'], ['ການປັບປຸງ ແລະຕິດຕໍ່', 'ເວລາ ລາຄາ ແລະກິດຈະກຳອາດປ່ຽນແປງ. ກວດສອບຢູ່ໜ້າງານ ຫຼືຕິດຕໍ່ laupetter72@gmail.com.'] ],
+};
 ---
 <BaseLayout lang={lang} title={meta.title} description={meta.description} messages={m}>
   <main class="mx-auto max-w-3xl px-4 py-24">
@@ -26,6 +32,8 @@ const meta = { title: `${legal.title} — ${m.footer.brand.name}`, description: 
           <p class="mt-1">{s.text}</p>
         </section>
       ))}
+      {extra[lang].map(([title, text]) => <section><h2 class="text-lg font-semibold text-stone-800">{title}</h2><p class="mt-1">{text}</p></section>)}
     </div>
   </main>
+  <Footer lang={lang} messages={m} />
 </BaseLayout>

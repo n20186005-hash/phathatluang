@@ -9,7 +9,6 @@ import History from '../../components/History.astro';
 import Festival from '../../components/Festival.astro';
 import Etiquette from '../../components/Etiquette.astro';
 import Guide from '../../components/Guide.astro';
-import Sources from '../../components/Sources.astro';
 import Food from '../../components/Food.astro';
 import Gallery from '../../components/Gallery.astro';
 import Reviews from '../../components/Reviews.astro';
@@ -41,7 +40,6 @@ const { lang, messages } = await getI18n(Astro.url);
     <Gallery messages={messages} />
     <Reviews messages={messages} />
     <TopicLinks messages={messages} />
-    <Sources messages={messages} />
     <MapSection lang={lang} messages={messages} />
   </main>
   <Footer lang={lang} messages={messages} />

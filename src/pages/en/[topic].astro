@@ -45,6 +45,8 @@ const webPageLd = {
 const jsonLd = [breadcrumbLd, faqLd, webPageLd];
 const alternates = [
   { hreflang: 'en', href: canonical },
+  { hreflang: 'zh-CN', href: `${domain}/zh/${data.slug}/` },
+  { hreflang: 'lo-LA', href: `${domain}/lo/${data.slug}/` },
   { hreflang: 'x-default', href: canonical },
 ];
 ---

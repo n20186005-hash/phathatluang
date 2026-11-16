@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import TopicPage from '../../components/TopicPage.astro';
+import { topics } from '../../data/topics';
+import { localizedTopic } from '../../data/topicsLocalized';
+import { siteConfig } from '../../config';
+import { htmlLang } from '../../i18n/ui';
+import zh from '../../i18n/zh.json';
+import lo from '../../i18n/lo.json';
+export function getStaticPaths() {
+  return (['zh', 'lo'] as const).flatMap(lang => topics.map(topic => ({ params: { lang, topic: topic.slug } })));
+}
+const lang = Astro.params.lang as 'zh' | 'lo';
+const data = localizedTopic(lang, Astro.params.topic!)!;
+const messages = { zh, lo }[lang];
+const canonical = `${siteConfig.domain}/${lang}/${data.slug}/`;
+const alternates = (['en', 'zh', 'lo'] as const).map(l => ({ hreflang: htmlLang[l], href: `${siteConfig.domain}/${l}/${data.slug}/` }));
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: data.metaTitle, description: data.metaDescription, inLanguage: htmlLang[lang], url: canonical },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: data.faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<BaseLayout lang={lang} title={data.metaTitle} description={data.metaDescription} messages={messages} canonical={canonical} alternates={alternates} jsonLd={jsonLd}>
+  <Header lang={lang} messages={messages} />
+  <TopicPage topic={data} lang={lang} />
+  <Footer lang={lang} messages={messages} />
+</BaseLayout>

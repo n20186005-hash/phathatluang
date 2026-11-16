@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Footer from '../../components/Footer.astro';
 import lo from '../../i18n/lo.json';
 import en from '../../i18n/en.json';
 import zh from '../../i18n/zh.json';
@@ -13,6 +14,29 @@ const { lang } = Astro.params;
 const m = { lo, en, zh }[lang];
 const legal = m.legal.privacy;
 const meta = { title: `${legal.title} — ${m.footer.brand.name}`, description: legal.title };
+const detail = {
+  en: [
+    ['Information processed when visiting', 'Your browser sends routine technical requests to our hosting provider, including IP address and user-agent information. The site also loads Google Analytics (GA4), Google Fonts and, when selected, external Google Maps links. These providers may process usage data under their own policies.'],
+    ['Analytics and third parties', 'Google Analytics helps us understand page views and broad usage patterns. We do not receive payment card data, and do not sell personal information. Review Google’s privacy policy for its handling of analytics data.'],
+    ['Emails and corrections', 'If you contact us, we receive your email address and message only to respond and correct information. Please do not send sensitive personal data.'],
+    ['Your choices and retention', 'You may block or clear cookies in your browser and use privacy controls or extensions. We do not presently offer a separate account or user profile. Analytics retention is governed by the configured provider settings.'],
+    ['External websites and changes', 'Links to maps and tourism sources lead to independent services with their own policies. We may revise this page when our practices change. For questions or correction requests: laupetter72@gmail.com.'],
+  ],
+  zh: [
+    ['访问网站时处理的信息', '浏览器会向网站托管服务发送常规技术请求，包括 IP 地址和浏览器标识。本站还加载 Google Analytics（GA4）、Google Fonts；点击地图时会打开外部 Google Maps。上述服务可能依据各自政策处理使用数据。'],
+    ['分析服务与第三方', 'Google Analytics 用于了解页面浏览量和整体访问情况。本站不收集付款卡资料，也不出售个人资料。有关 Google 的数据处理方式，请参阅其隐私政策。'],
+    ['邮件与纠错', '如您发送邮件，我们会收到您的邮箱和邮件内容，以便回复或修正资料。请勿在邮件中提供敏感个人信息。'],
+    ['您的选择与保留期限', '您可通过浏览器拦截或清除 Cookie，使用浏览器隐私控制。本站不提供用户账户或个人档案。分析数据的保留期限依实际服务设置执行。'],
+    ['外部网站与政策更新', '地图及旅游资料链接指向独立第三方网站，其政策可能不同。数据处理方式变化时我们会更新本页。隐私咨询及资料更正：laupetter72@gmail.com。'],
+  ],
+  lo: [
+    ['ຂໍ້ມູນເມື່ອເຂົ້າຊົມ', 'ບຣາວເຊີສົ່ງຄຳຂໍທາງເທັກນິກໄປຫາຜູ້ໃຫ້ບໍລິການໂຮສຕິງ ເຊັ່ນ IP ແລະຂໍ້ມູນບຣາວເຊີ. ເວັບໄຊໃຊ້ Google Analytics (GA4), Google Fonts ແລະລິ້ງ Google Maps.'],
+    ['ການວິເຄາະ ແລະບຸກຄົນທີສາມ', 'Google Analytics ຊ່ວຍເຂົ້າໃຈການເຂົ້າຊົມໂດຍລວມ. ພວກເຮົາບໍ່ເກັບຂໍ້ມູນບັດຊຳລະເງິນ ຫຼືຂາຍຂໍ້ມູນສ່ວນຕົວ.'],
+    ['ອີເມວ ແລະການແກ້ໄຂ', 'ຖ້າທ່ານສົ່ງອີເມວ ພວກເຮົາຈະໃຊ້ທີ່ຢູ່ ແລະຂໍ້ຄວາມເພື່ອຕອບກັບ ຫຼືແກ້ຂໍ້ມູນ.'],
+    ['ສິດທິ ແລະການເກັບຮັກສາ', 'ທ່ານສາມາດລຶບ ຫຼືປິດກັ້ນຄຸກກີ້ຜ່ານບຣາວເຊີ. ບໍ່ມີບັນຊີຜູ້ໃຊ້ໃນເວັບໄຊນີ້.'],
+    ['ເວັບໄຊພາຍນອກ ແລະຕິດຕໍ່', 'ລິ້ງແຜນທີ່ ແລະແຫຼ່ງທ່ອງທ່ຽວມີນະໂຍບາຍຂອງຕົນເອງ. ຄຳຖາມ ຫຼືຂໍແກ້ໄຂ: laupetter72@gmail.com.'],
+  ],
+};
 ---
 <BaseLayout lang={lang} title={meta.title} description={meta.description} messages={m}>
   <main class="mx-auto max-w-3xl px-4 py-24">
@@ -26,6 +50,8 @@ const meta = { title: `${legal.title} — ${m.footer.brand.name}`, description: 
           <p class="mt-1">{s.text}</p>
         </section>
       ))}
+      {detail[lang].map(([title, text]) => <section><h2 class="text-lg font-semibold text-stone-800">{title}</h2><p class="mt-1">{text}</p></section>)}
     </div>
   </main>
+  <Footer lang={lang} messages={m} />
 </BaseLayout>
