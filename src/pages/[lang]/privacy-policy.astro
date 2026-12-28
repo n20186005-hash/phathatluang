@@ -53,6 +53,10 @@ const detail = {
         </section>
       ))}
       {detail[lang].map(([title, text]) => <section><h2 class="text-lg font-semibold text-stone-800">{title}</h2><p class="mt-1">{text}</p></section>)}
+      <section>
+        <h2 class="text-lg font-semibold text-stone-800">Cloudflare Web Analytics</h2>
+        <p class="mt-1">{m.analyticsConsent.performance}</p>
+      </section>
     </div>
   </main>
   <Footer lang={lang} messages={m} />

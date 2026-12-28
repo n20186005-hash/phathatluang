@@ -25,6 +25,10 @@ const meta = { title: `${legal.title} — ${m.footer.brand.name}`, description: 
     <div class="mt-6 space-y-4">
       <section class="rounded-xl border border-stone-200 p-5"><h2 class="text-lg font-semibold text-stone-800">{legal.necessary.label}</h2><p class="mt-2 text-stone-700">{legal.necessary.desc}</p></section>
       <AnalyticsConsent copy={m.analyticsConsent} />
+      <section class="rounded-xl border border-stone-200 p-5">
+        <h2 class="text-lg font-semibold text-stone-800">Cloudflare Web Analytics</h2>
+        <p class="mt-2 text-stone-700">{m.analyticsConsent.performance}</p>
+      </section>
       <section class="rounded-xl border border-stone-200 p-5"><h2 class="text-lg font-semibold text-stone-800">Google Fonts / Google Maps</h2><p class="mt-2 text-stone-700">{lang === 'zh' ? '页面字体加载可能向 Google 发送技术请求；地图仅在点击外部链接后打开。' : lang === 'lo' ? 'Google Fonts ອາດຮັບຂໍ້ມູນຄຳຂໍທາງເທັກນິກ; ແຜນທີ່ເປີດເມື່ອກົດລິ້ງ.' : 'Font loading may send technical requests to Google. Maps open after you select an external link.'}</p></section>
     </div>
   </main>

@@ -463,9 +463,10 @@
     "block": "Decline analytics",
     "allow": "Allow analytics",
     "settings": "Cookie Settings",
-    "enabled": "Analytics is on.",
-    "disabled": "Analytics is off.",
-    "unavailable": "This browser could not save your choice. Analytics is off on this page."
+    "enabled": "Google Analytics is on.",
+    "disabled": "Google Analytics is off.",
+    "unavailable": "This browser could not save your choice. Google Analytics is off on this page.",
+    "performance": "Cloudflare Web Analytics collects page performance measurements without using cookies. This setting controls Google Analytics only."
   },
   "legal": {
     "privacy": {

@@ -463,9 +463,10 @@
     "block": "拒绝分析",
     "allow": "允许分析",
     "settings": "Cookie 设置",
-    "enabled": "已开启访问分析。",
-    "disabled": "已关闭访问分析。",
-    "unavailable": "浏览器无法保存您的选择，本页已关闭访问分析。"
+    "enabled": "已开启 Google Analytics。",
+    "disabled": "已关闭 Google Analytics。",
+    "unavailable": "浏览器无法保存您的选择，本页已关闭 Google Analytics。",
+    "performance": "Cloudflare Web Analytics 无需 Cookie 即可统计页面性能。本设置仅控制 Google Analytics。"
   },
   "legal": {
     "privacy": {

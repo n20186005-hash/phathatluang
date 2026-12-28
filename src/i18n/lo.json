@@ -463,9 +463,10 @@
     "block": "ປະຕິເສດການວິເຄາະ",
     "allow": "ອະນຸຍາດການວິເຄາະ",
     "settings": "ການຕັ້ງຄ່າຄຸກກີ້",
-    "enabled": "ເປີດການວິເຄາະແລ້ວ.",
-    "disabled": "ປິດການວິເຄາະແລ້ວ.",
-    "unavailable": "ບຣາວເຊີບັນທຶກການເລືອກບໍ່ໄດ້. ການວິເຄາະຖືກປິດໃນໜ້ານີ້."
+    "enabled": "ເປີດ Google Analytics ແລ້ວ.",
+    "disabled": "ປິດ Google Analytics ແລ້ວ.",
+    "unavailable": "ບຣາວເຊີບັນທຶກການເລືອກບໍ່ໄດ້. Google Analytics ຖືກປິດໃນໜ້ານີ້.",
+    "performance": "Cloudflare Web Analytics ວັດແທກປະສິດທິພາບຂອງໜ້າເວັບໂດຍບໍ່ໃຊ້ຄຸກກີ້. ການຕັ້ງຄ່ານີ້ຄວບຄຸມສະເພາະ Google Analytics."
   },
   "legal": {
     "privacy": {
