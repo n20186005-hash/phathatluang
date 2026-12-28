@@ -1,0 +1,35 @@
+---
+interface Props {
+  copy: {
+    title: string;
+    explanation: string;
+    allow: string;
+    block: string;
+    settings: string;
+    enabled: string;
+    disabled: string;
+    unavailable: string;
+  };
+  settingsUrl?: string;
+}
+const { copy, settingsUrl } = Astro.props;
+const banner = Boolean(settingsUrl);
+const buttonStyle = 'min-h-12 min-w-0 rounded-lg border border-teak/40 bg-white px-3 py-2 font-semibold text-teak [overflow-wrap:anywhere] hover:bg-ivory focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teak';
+---
+<section
+  hidden={banner}
+  data-analytics-consent={banner ? 'banner' : 'settings'}
+  aria-labelledby={banner ? 'analytics-banner-title' : 'analytics-settings-title'}
+  class:list={['rounded-2xl border border-gold/50 bg-ivory p-4 text-teak', banner && 'fixed inset-x-3 bottom-3 z-[55] max-w-md shadow-xl sm:left-auto sm:right-5 sm:bottom-5']}
+>
+  <h2 id={banner ? 'analytics-banner-title' : 'analytics-settings-title'} class="font-display text-lg font-semibold">{copy.title}</h2>
+  <p class="mt-1 text-sm leading-relaxed">{copy.explanation}</p>
+  <div data-analytics-actions hidden>
+    <div class="mt-3 grid grid-cols-2 gap-2">
+      <button class={buttonStyle} type="button" data-analytics-choice="denied">{copy.block}</button>
+      <button class={buttonStyle} type="button" data-analytics-choice="granted">{copy.allow}</button>
+    </div>
+  </div>
+  <p hidden={banner} class="mt-3 text-sm" role="status" data-analytics-status data-enabled={copy.enabled} data-disabled={copy.disabled} data-unavailable={copy.unavailable}>{copy.disabled}</p>
+  {settingsUrl && <a class="mt-2 inline-block text-sm font-semibold underline underline-offset-2" href={settingsUrl}>{copy.settings}</a>}
+</section>

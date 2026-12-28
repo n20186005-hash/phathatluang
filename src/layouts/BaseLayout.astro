@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { siteConfig } from '../config';
 import { htmlLang, languagesList, type Lang } from '../i18n/ui';
+import AnalyticsConsent from '../components/AnalyticsConsent.astro';
 
 interface Props {
   lang: Lang;
@@ -87,14 +88,7 @@ const jsonLd = jsonLdOverride ?? defaultJsonLd;
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-HXM22WWPKP');
-    </script>
+    <script is:inline defer src="/analytics-consent.js"></script>
     <link
       href="https://fonts.googleapis.com/css2?family=Trirong:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Sarabun:wght@300;400;500;600;700&family=Charm:wght@400;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"
       rel="stylesheet"
@@ -103,5 +97,6 @@ const jsonLd = jsonLdOverride ?? defaultJsonLd;
   </head>
   <body class="grain">
     <slot />
+    <AnalyticsConsent settingsUrl={`/${lang}/cookie-settings/`} copy={messages.analyticsConsent} />
   </body>
 </html>

@@ -32,24 +32,10 @@
     "boardEn": "Pha That Luang Vientiane",
     "coordsLabel": "17.9766°N, 102.6364°E · Xaysettha District (4 km from city center)",
     "plannerTitle": "Sun & Sky Planner",
-    "liveWeather": "Live",
-    "plannerNote": "Times are estimated based on stupa coordinates",
-    "defaultTemp": "31°",
-    "defaultCond": "Partly cloudy",
-    "defaultWind": "8 km/h",
-    "sunsetIndexLabel": "Tonight's Sky",
-    "sunsetIndexDefault": "Soft sunset",
-    "goldenHourLabel": "Golden Hour",
-    "sunsetLabel": "Sunset",
-    "blueHourLabel": "Blue Hour",
+    "forecastLink": "Vientiane weather forecast (WMO)",
+    "forecastNote": "Check local conditions and sunset time before heading to the stupa.",
     "crowdWarningLabel": "Crowds",
-    "defaultGolden": "17:00 – 17:40",
-    "defaultSunset": "18:00",
-    "defaultBlue": "18:20 – 18:50",
-    "defaultTip": "Quietest in the morning",
-    "lightCaption": "Live data from Open-Meteo at stupa coordinates",
-    "weatherError": "Could not load weather",
-    "goldenChanceLabel": "Golden-light chance"
+    "defaultTip": "Quietest in the morning"
   },
   "about": {
     "label": "Core Highlights",
@@ -362,7 +348,7 @@
   "sources": {
     "label": "Sources",
     "heading": "Our References",
-    "intro": "This non-profit guide compiles public information to help visitors plan their trip responsibly.",
+    "intro": "This independent guide compiles public information to help visitors plan their trip responsibly.",
     "photoTitle": "Image Credits",
     "photoItems": [
       {
@@ -374,10 +360,10 @@
     "factTitle": "Facts & Data",
     "factText": "Ratings, opening hours, ticket prices and coordinates are compiled from public sources and verified in October 2026, but may change — please verify on-site before your trip.",
     "correctionTitle": "Found a mistake?",
-    "correctionText": "We are a small non-profit team. If there is any incorrect or outdated information, please let us know and we will fix it.",
+    "correctionText": "We are a small independent team. If there is any incorrect or outdated information, please let us know and we will fix it.",
     "correctionMailto": "mailto:laupetter72@gmail.com",
     "correctionCta": "Email us",
-    "copyright": "Pha That Luang Guide · Non-profit visitor resource"
+    "copyright": "Pha That Luang Guide · Visitor resource"
   },
   "mapSection": {
     "label": "Location & Map",
@@ -410,7 +396,7 @@
       "name": "Pha That Luang",
       "tagline": "Pha That Luang Vientiane · Vientiane"
     },
-    "about": "A free, non-profit visitor guide to Pha That Luang — history, architecture, culture, and how to visit responsibly.",
+    "about": "A free, independent visitor guide to Pha That Luang — history, architecture, culture, and how to visit responsibly.",
     "navTitle": "Explore",
     "navItems": [
       {
@@ -466,19 +452,29 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Settings",
-    "disclaimerLead": "The Pha That Luang guide is an independent non-profit resource — not an official website of any agency or business.",
+    "disclaimerLead": "The Pha That Luang guide is an independent resource — not an official website of any agency or business.",
     "unofficial": "Unofficial · Community-made visitor guide",
     "dataSource": "Data from public travel reviews",
-    "copyright": "© 2026 Pha That Luang Guide · Non-profit"
+    "copyright": "© 2026 Pha That Luang Guide"
+  },
+  "analyticsConsent": {
+    "title": "Optional analytics",
+    "explanation": "With your permission, Google Analytics measures visits and may set analytics cookies. This browser remembers your choice. Change it anytime in Cookie Settings.",
+    "block": "Decline analytics",
+    "allow": "Allow analytics",
+    "settings": "Cookie Settings",
+    "enabled": "Analytics is on.",
+    "disabled": "Analytics is off.",
+    "unavailable": "This browser could not save your choice. Analytics is off on this page."
   },
   "legal": {
     "privacy": {
       "title": "Privacy Policy",
-      "updated": "Last updated: November 2026",
+      "updated": "Last updated: December 2026",
       "sections": [
         {
           "title": "1. Who we are",
-          "text": "This is a non-profit visitor guide to Pha That Luang. We do not sell products or services, nor do we operate the attraction."
+          "text": "This is an independent visitor guide to Pha That Luang. We do not sell products or services, nor do we operate the attraction."
         },
         {
           "title": "2. What we collect",
@@ -514,11 +510,11 @@
     },
     "cookies": {
       "title": "Cookie Settings",
-      "updated": "Last updated: November 2026",
-      "intro": "Manage the cookies stored by this non-profit guide. You can change this anytime.",
+      "updated": "Last updated: December 2026",
+      "intro": "This page lets you change analytics permissions on this browser.",
       "necessary": {
         "label": "Strictly Necessary",
-        "desc": "Required for the site to function, always on."
+        "desc": "We remember your analytics choice in your browser’s local storage."
       },
       "analytics": {
         "label": "Privacy-friendly Analytics",

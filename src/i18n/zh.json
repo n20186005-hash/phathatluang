@@ -32,24 +32,10 @@
     "boardEn": "Pha That Luang Vientiane",
     "coordsLabel": "17.9766°N, 102.6364°E · Xaysettha区（距市中心仅 4 公里）",
     "plannerTitle": "日照与天色规划",
-    "liveWeather": "实时",
-    "plannerNote": "时间为按佛塔坐标估算",
-    "defaultTemp": "31°",
-    "defaultCond": "局部多云",
-    "defaultWind": "8 公里/时",
-    "sunsetIndexLabel": "今夜天色",
-    "sunsetIndexDefault": "柔和日落",
-    "goldenHourLabel": "黄金时刻",
-    "sunsetLabel": "日落",
-    "blueHourLabel": "蓝调时刻",
+    "forecastLink": "万象天气预报（世界气象组织）",
+    "forecastNote": "前往塔銮寺前，请查看当地天气和日落时间。",
     "crowdWarningLabel": "人流",
-    "defaultGolden": "17:00 – 17:40",
-    "defaultSunset": "18:00",
-    "defaultBlue": "18:20 – 18:50",
-    "defaultTip": "清晨最清静",
-    "lightCaption": "来自 Open-Meteo 的佛塔坐标实时数据",
-    "weatherError": "无法加载天气",
-    "goldenChanceLabel": "黄金光线概率"
+    "defaultTip": "清晨最清静"
   },
   "about": {
     "label": "核心亮点",
@@ -362,7 +348,7 @@
   "sources": {
     "label": "来源",
     "heading": "我们的参考",
-    "intro": "这份非营利的指南整合公开信息，帮助游客负责任地规划行程。",
+    "intro": "这份独立指南整合公开信息，帮助游客负责任地规划行程。",
     "photoTitle": "图片来源",
     "photoItems": [
       {
@@ -374,10 +360,10 @@
     "factTitle": "事实与数据",
     "factText": "评分、开放时间、门票价格与坐标整理自公开来源，已于 2026 年 10 月核实，但可能变动——出行前请在现场核实。",
     "correctionTitle": "发现错误？",
-    "correctionText": "我们是一个小型非营利团队。若有任何错误或过时信息，请告知，我们会修正。",
+    "correctionText": "我们是一个小型独立团队。若有任何错误或过时信息，请告知，我们会修正。",
     "correctionMailto": "mailto:laupetter72@gmail.com",
     "correctionCta": "给我们发邮件",
-    "copyright": "塔銮寺指南 · 非营利游览资源"
+    "copyright": "塔銮寺指南 · 独立游览资源"
   },
   "mapSection": {
     "label": "位置与地图",
@@ -410,7 +396,7 @@
       "name": "塔銮寺",
       "tagline": "Pha That Luang Vientiane · 万象"
     },
-    "about": "一份免费、非营利的塔銮寺游览指南——历史、建筑与文化，以及如何负责任地游玩。",
+    "about": "一份免费、独立的塔銮寺游览指南——历史、建筑与文化，以及如何负责任地游玩。",
     "navTitle": "探索",
     "navItems": [
       {
@@ -466,19 +452,29 @@
     "privacy": "隐私政策",
     "terms": "服务条款",
     "cookies": "Cookie 设置",
-    "disclaimerLead": "塔銮寺指南是独立的非营利资源——并非任何机构或商家的官方网站。",
+    "disclaimerLead": "塔銮寺指南是独立资源——并非任何机构或商家的官方网站。",
     "unofficial": "非官方 · 社区制作的游览指南",
     "dataSource": "数据来自公开旅行评价",
-    "copyright": "© 2026 塔銮寺指南 · 非营利"
+    "copyright": "© 2026 塔銮寺指南"
+  },
+  "analyticsConsent": {
+    "title": "可选访问分析",
+    "explanation": "经您允许后，Google Analytics 会统计访问情况，并可能设置分析 Cookie。浏览器会记住您的选择，您可随时在 Cookie 设置中更改。",
+    "block": "拒绝分析",
+    "allow": "允许分析",
+    "settings": "Cookie 设置",
+    "enabled": "已开启访问分析。",
+    "disabled": "已关闭访问分析。",
+    "unavailable": "浏览器无法保存您的选择，本页已关闭访问分析。"
   },
   "legal": {
     "privacy": {
       "title": "隐私政策",
-      "updated": "最后更新：2026 年 11 月",
+      "updated": "最后更新：2026 年 12 月",
       "sections": [
         {
           "title": "1. 我们是谁",
-          "text": "这是一份关于塔銮寺的非营利游览指南。我们不售卖商品或服务，也不经营景点。"
+          "text": "这是一份关于塔銮寺的独立游览指南。我们不售卖商品或服务，也不经营景点。"
         },
         {
           "title": "2. 我们收集什么",
@@ -514,11 +510,11 @@
     },
     "cookies": {
       "title": "Cookie 设置",
-      "updated": "最后更新：2026 年 11 月",
-      "intro": "管理这份非营利指南存储的 Cookie。你可随时更改。",
+      "updated": "最后更新：2026 年 12 月",
+      "intro": "您可以在本页更改当前浏览器的访问分析权限。",
       "necessary": {
         "label": "绝对必要",
-        "desc": "网站运行所需，始终开启。"
+        "desc": "我们在浏览器的本地存储中记住您的访问分析选择。"
       },
       "analytics": {
         "label": "注重隐私的分析",
