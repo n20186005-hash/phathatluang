@@ -444,4 +444,25 @@
     <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/attractions/phat-tich-temple/" />
     <changefreq>monthly</changefreq><priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://phathatluang.com/lo/travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phathatluang.com/lo/travel-map/" />
+  </url>
+  <url>
+    <loc>https://phathatluang.com/en/travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phathatluang.com/lo/travel-map/" />
+  </url>
+  <url>
+    <loc>https://phathatluang.com/zh/travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="lo" href="https://phathatluang.com/lo/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://phathatluang.com/en/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://phathatluang.com/zh/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phathatluang.com/lo/travel-map/" />
+  </url>
 </urlset>

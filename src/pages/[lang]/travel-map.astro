@@ -1,0 +1,155 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import { getI18n, htmlLang, languagesList } from '../../i18n/ui';
+import { siteConfig } from '../../config';
+import { mapCopy, mapSlug, mapSources, routes } from '../../data/travelMap';
+
+export function getStaticPaths() {
+  return languagesList.map(lang => ({ params: { lang } }));
+}
+
+const { lang, messages } = await getI18n(Astro.url);
+const copy = mapCopy[lang];
+const localPath = (locale: string) => `/${locale}/${mapSlug}/`;
+const canonical = `${siteConfig.domain}${localPath(lang)}`;
+const alternates = [
+  ...languagesList.map(locale => ({ hreflang: htmlLang[locale], href: `${siteConfig.domain}${localPath(locale)}` })),
+  { hreflang: 'x-default', href: `${siteConfig.domain}${localPath('lo')}` },
+];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org', '@type': 'Article', headline: copy.heading,
+    description: copy.description, inLanguage: htmlLang[lang], mainEntityOfPage: canonical,
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: copy.home, item: `${siteConfig.domain}/${lang}/` },
+      { '@type': 'ListItem', position: 2, name: copy.heading, item: canonical },
+    ],
+  },
+];
+const panels = [{ id: 'city', heading: copy.city }, { id: 'region', heading: copy.region }];
+---
+
+<BaseLayout lang={lang} title={copy.title} description={copy.description} messages={messages} canonical={canonical} alternates={alternates} jsonLd={jsonLd}>
+  <Header lang={lang} messages={messages} localeRoute={mapSlug} />
+  <main class="bg-teak text-ivory">
+    <article class="map-article mx-auto max-w-6xl px-4 sm:px-6 pt-24 pb-16">
+      <a href={`/${lang}/`} class="map-link">← {copy.home}</a>
+      <h1 class="font-display mt-5 mb-4 text-3xl md:text-5xl text-goldBright">{copy.heading}</h1>
+      <p class="max-w-3xl leading-relaxed">{copy.intro}</p>
+      <section class="mt-8" aria-labelledby="route-maps-title">
+        <h2 id="route-maps-title" class="font-display text-2xl text-goldBright mb-4">{copy.map}</h2>
+        <div class="map-panels">
+          {panels.map(panel => (
+            <figure>
+              <figcaption>{panel.heading}</figcaption>
+              <svg viewBox="0 0 280 246" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+                <rect width="280" height="246" fill="#f6eedb" />
+                {panel.id === 'city' ? (
+                  <g>
+                    <path d="M-12 152 Q54 199 117 223 Q176 249 293 239" fill="none" stroke="#bfdde1" stroke-width="29" />
+                    <path d="M-12 152 Q54 199 117 223 Q176 249 293 239" fill="none" stroke="#75abb4" stroke-width="1.5" />
+                    <path d="M22 82 Q88 83 155 102 T267 85 M26 107 Q84 109 148 128 T255 140 M51 130 L112 92 M103 174 L159 113 M188 193 L236 142 M203 67 L212 104" fill="none" stroke="#d2c3a7" stroke-width="1.25" />
+                    <text x="14" y="228" fill="#234e5a">{copy.mekong}</text>
+                  </g>
+                ) : (
+                  <g>
+                    <path d="M-13 197 Q28 207 64 224 T135 248" fill="none" stroke="#bfdde1" stroke-width="17" />
+                    <path d="M103 14 Q125 3 139 18 L158 25 134 36 131 59 118 52 96 63 98 44 86 35Z" fill="#bfdde1" stroke="#75abb4" stroke-width="1.5" />
+                    <path d="M197 71 l12 -22 12 22 m-2 -4 11 -23 12 23 m-52 16 9 -16 10 16" fill="none" stroke="#91ab89" stroke-width="2.5" stroke-linecap="round" />
+                    <circle cx="53" cy="203" r="4" fill="#362a20" />
+                    <text x="15" y="190" fill="#362a20">{copy.capital}</text>
+                  </g>
+                )}
+                <path d="M243 38v-17l-4 6m4-6 4 6" stroke="#362a20" stroke-width="1.5" fill="none" />
+                <text x="252" y="35" text-anchor="middle" fill="#362a20">{copy.north}</text>
+                {routes.filter(route => route.panel === panel.id).map(route => {
+                  const coordinates = route.points.map(point => [point.x, point.y]);
+                  return <polyline points={(route.lead ? [route.lead, ...coordinates] : coordinates).map(pair => pair.join(',')).join(' ')} fill="none" stroke={route.color} stroke-dasharray={route.dash} stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />;
+                })}
+                {routes.filter(route => route.panel === panel.id).map(route => route.points.map((point, index) => (
+                  <g transform={`translate(${point.x} ${point.y})`}>
+                    <rect x="-14" y="-11" width="28" height="22" rx="8" fill="#fff8e9" stroke={route.color} stroke-width="2" />
+                    <text x="0" y="5" text-anchor="middle" fill={route.color} font-weight="700">{route.prefix}{index + 1}</text>
+                  </g>
+                )))}
+              </svg>
+            </figure>
+          ))}
+        </div>
+        <p class="mt-3 text-sm">{copy.note}</p>
+        <nav class="map-legend mt-4" aria-label={copy.nav}>
+          {routes.map((route, index) => (
+            <a href={`#${route.id}`} class="map-link">
+              <svg viewBox="0 0 34 10" width="34" height="10" aria-hidden="true">
+                <rect width="34" height="10" fill="#fff8e9" rx="5" />
+                <path d="M3 5h28" stroke={route.color} stroke-dasharray={route.dash} stroke-width="3" stroke-linecap="round" />
+              </svg>
+              <span>{route.prefix} · {copy.routes[index].name}</span>
+            </a>
+          ))}
+        </nav>
+      </section>
+      {routes.map((route, routeIndex) => {
+        const { name, duration, advice, stops } = copy.routes[routeIndex];
+        return (
+          <section id={route.id} class="route-card rounded-xl border border-gold/25 mt-7 p-4 sm:p-6">
+            <h2 class="font-display text-2xl text-goldBright">{route.prefix} · {name}</h2>
+            <p class="mt-1 font-semibold">{duration}</p>
+            <p class="mt-3">{advice}</p>
+            <ol class="mt-5 space-y-4">
+              {route.points.map((point, index) => (
+                <li>
+                  <h3 class="font-semibold text-goldBright">{route.prefix}{index + 1}. {stops[index][0]}</h3>
+                  <p>{stops[index][1]}</p>
+                  {point.slug && <a class="map-link inline-block mt-1" href={`/${lang}/${point.slug}/`} aria-label={`${copy.details} · ${stops[index][0]}`}>{copy.details} →</a>}
+                </li>
+              ))}
+            </ol>
+          </section>
+        );
+      })}
+      <section class="mt-10">
+        <h2 class="font-display text-2xl text-goldBright mb-4">{copy.tipsTitle}</h2>
+        <dl class="space-y-4">
+          {copy.tips.map(([label, advice]) => <div><dt class="font-semibold text-goldBright">{label}</dt><dd>{advice}</dd></div>)}
+        </dl>
+      </section>
+      <section class="mt-10">
+        <h2 class="font-display text-2xl text-goldBright mb-4">{copy.faqTitle}</h2>
+        {copy.faq.map(([question, answer]) => (
+          <details class="border-b border-gold/20 py-3">
+            <summary class="cursor-pointer font-semibold">{question}</summary>
+            <p class="mt-2">{answer}</p>
+          </details>
+        ))}
+      </section>
+      <section class="mt-10">
+        <h2 class="font-display text-2xl text-goldBright mb-4">{copy.sourcesTitle}</h2>
+        <ul class="list-disc pl-5 space-y-2">
+          {mapSources.map((url, index) => <li><a href={url} class="map-link">{copy.sources[index]}</a></li>)}
+        </ul>
+      </section>
+    </article>
+  </main>
+  <Footer lang={lang} messages={messages} />
+</BaseLayout>
+
+<style>
+  .map-article { overflow-wrap: anywhere; }
+  .map-panels { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+  figure { background: #f6eedb; border-radius: .8rem; color: #362a20; margin: 0; }
+  figcaption { font-weight: 700; padding: .7rem .85rem 0; }
+  figure svg { display: block; width: 100%; max-width: 420px; margin: auto; font: 15px system-ui, sans-serif; }
+  .map-legend { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .map-legend a { display: inline-flex; align-items: center; min-height: 44px; gap: .5rem; padding: .25rem .7rem; border: 1px solid #ba9b56; border-radius: .5rem; }
+  .map-legend svg { flex: none; }
+  .map-link { color: var(--color-goldBright); text-decoration: underline; text-underline-offset: .17em; }
+  :is(a, summary):focus-visible { outline: 2px solid #fbe2a0; outline-offset: 4px; }
+  .route-card { scroll-margin-top: 5rem; }
+  @media (min-width: 640px) { .map-panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>

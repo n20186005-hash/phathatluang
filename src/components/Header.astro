@@ -4,9 +4,10 @@ import { languages, languagesList, type Lang } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
+  localeRoute?: string;
   messages: Record<string, any>;
 }
-const { lang, messages } = Astro.props;
+const { lang, messages, localeRoute } = Astro.props;
 const h = messages.header;
 
 const navItems = [
@@ -22,12 +23,12 @@ const navItems = [
   { label: h.guides, href: `/${lang}/visiting-guide/` },
 ];
 
-const switchTo = (target: Lang) => `/${target}/`;
+const switchTo = (target: Lang) => localeRoute ? `/${target}/${localeRoute}/` : `/${target}/`;
 ---
 
 <header class="fixed top-0 inset-x-0 z-50 bg-teak/90 backdrop-blur-md border-b border-gold/20">
-  <div class="max-w-7xl mx-auto px-5 h-16 flex items-center justify-between">
-    <a href={`/${lang}/`} class="font-display text-goldBright tracking-wide text-lg whitespace-nowrap">
+  <div class:list={["max-w-7xl mx-auto px-5 h-16 flex items-center justify-between", localeRoute && "max-md:gap-2"]}>
+    <a href={`/${lang}/`} class:list={["font-display text-goldBright tracking-wide text-lg whitespace-nowrap", localeRoute && "max-md:min-w-0 max-md:whitespace-normal max-md:leading-tight"]}>
       {siteConfig.name[lang]}
     </a>
 
@@ -37,7 +38,7 @@ const switchTo = (target: Lang) => `/${target}/`;
       ))}
     </nav>
 
-    <div class="flex items-center gap-2">
+    <div class:list={["flex items-center gap-2", localeRoute && "max-md:shrink-0"]}>
       <div class="flex items-center rounded-full border border-gold/30 overflow-hidden text-xs">
         {languagesList.map((l) => (
           <a

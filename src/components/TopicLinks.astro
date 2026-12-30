@@ -1,4 +1,6 @@
 ---
+import { mapSlug } from "../data/travelMap";
+
 interface Props {
   messages: Record<string, any>;
   lang: 'en' | 'zh' | 'lo';
@@ -27,6 +29,11 @@ const t = messages.topicLinks;
           <span class="text-goldBright text-sm font-medium">{item.cta} →</span>
         </a>
       ))}
+    </div>
+    <div>
+    <a href={`/${lang}/${mapSlug}/`} class="mt-6 inline-flex text-goldBright hover:underline font-medium">
+      {lang === "zh" ? "万象旅游地图与五条路线 →" : lang === "lo" ? "ແຜນທີ່ທ່ຽວວຽງຈັນຫ້າເສັ້ນທາງ →" : "Vientiane map and five routes →"}
+    </a>
     </div>
     <a href={`/${lang}/nearby-attractions/`} class="mt-6 inline-flex text-goldBright hover:underline font-medium">
       {lang === 'zh' ? '探索塔銮周边景点 →' : lang === 'lo' ? 'ສຳຫຼວດສະຖານທີ່ໃກ້ຄຽງ →' : 'Explore nearby Vientiane attractions →'}
