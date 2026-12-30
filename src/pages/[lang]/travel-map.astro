@@ -66,7 +66,7 @@ const panels = [{ id: 'city', heading: copy.city }, { id: 'region', heading: cop
                   </g>
                 )}
                 <path d="M243 38v-17l-4 6m4-6 4 6" stroke="#362a20" stroke-width="1.5" fill="none" />
-                <text x="252" y="35" text-anchor="middle" fill="#362a20">{copy.north}</text>
+                <text x={lang === "lo" ? 228 : 252} y="35" text-anchor={lang === "lo" ? "end" : "middle"} fill="#362a20">{copy.north}</text>
                 {routes.filter(route => route.panel === panel.id).map(route => {
                   const coordinates = route.points.map(point => [point.x, point.y]);
                   return <polyline points={(route.lead ? [route.lead, ...coordinates] : coordinates).map(pair => pair.join(',')).join(' ')} fill="none" stroke={route.color} stroke-dasharray={route.dash} stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />;
